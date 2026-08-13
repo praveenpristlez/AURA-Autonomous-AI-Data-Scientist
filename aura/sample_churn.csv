@@ -1,0 +1,2001 @@
+CustomerID,Tenure,MonthlyCharges,Contract,SupportCalls,InternetService,SignupDate,Churn
+CUST-00000,44,42.62,Month-to-month,2,Fiber optic,2020-11-29,No
+CUST-00001,47,21.57,Two year,4,DSL,2021-08-13,Yes
+CUST-00002,64,52.59,Month-to-month,1,DSL,2020-03-06,No
+CUST-00003,67,70.25,Month-to-month,4,Fiber optic,2022-08-24,No
+CUST-00004,67,22.84,Month-to-month,0,DSL,2023-07-10,Yes
+CUST-00005,9,75.92,Month-to-month,1,Fiber optic,2020-08-16,Yes
+CUST-00006,21,107.43,Two year,1,,2021-11-29,No
+CUST-00007,36,90.47,One year,1,No,2021-12-08,No
+CUST-00008,70,,Month-to-month,3,Fiber optic,2020-09-16,Yes
+CUST-00009,12,115.6,Two year,2,DSL,2023-08-24,Yes
+CUST-00010,58,115.83,One year,2,Fiber optic,2022-05-20,No
+CUST-00011,65,102.43,Month-to-month,2,DSL,2022-01-18,Yes
+CUST-00012,39,80.77,Month-to-month,0,No,2020-11-20,Yes
+CUST-00013,46,68.78,Two year,0,Fiber optic,2020-10-13,No
+CUST-00014,37,21.33,Month-to-month,1,DSL,2022-02-17,No
+CUST-00015,25,80.63,Month-to-month,3,DSL,2020-11-22,No
+CUST-00016,9,118.91,Month-to-month,1,No,2023-03-29,Yes
+CUST-00017,20,101.81,Month-to-month,0,No,2023-04-14,Yes
+CUST-00018,69,54.06,One year,2,DSL,2020-04-30,No
+CUST-00019,47,35.2,Month-to-month,1,DSL,2022-01-06,No
+CUST-00020,64,98.41,One year,0,Fiber optic,2020-03-04,No
+CUST-00021,49,94.39,Month-to-month,1,No,2024-01-01,No
+CUST-00022,29,116.7,Month-to-month,3,DSL,2020-01-26,No
+CUST-00023,19,107.48,Month-to-month,3,,2022-05-08,Yes
+CUST-00024,19,75.57,Month-to-month,2,Fiber optic,2022-01-28,Yes
+CUST-00025,14,30.13,One year,4,Fiber optic,2024-01-24,No
+CUST-00026,39,68.35,Two year,0,DSL,2022-10-24,No
+CUST-00027,32,51.37,One year,0,Fiber optic,2023-01-12,No
+CUST-00028,65,71.24,Month-to-month,5,No,2023-06-06,No
+CUST-00029,9,50.17,Month-to-month,1,Fiber optic,2020-01-02,Yes
+CUST-00030,57,106.18,Month-to-month,1,DSL,2020-02-13,Yes
+CUST-00031,32,104.43,Month-to-month,2,No,2020-04-17,Yes
+CUST-00032,31,51.55,Month-to-month,1,Fiber optic,2020-05-20,No
+CUST-00033,23,79.96,One year,3,DSL,2020-11-07,No
+CUST-00034,35,63.02,One year,1,DSL,2023-06-29,No
+CUST-00035,55,110.91,Two year,1,Fiber optic,2021-03-13,No
+CUST-00036,28,38.74,Month-to-month,1,DSL,2021-03-03,Yes
+CUST-00037,34,89.77,Month-to-month,1,DSL,2023-03-06,No
+CUST-00038,0,117.04,Month-to-month,3,Fiber optic,2021-05-01,Yes
+CUST-00039,0,37.53,Two year,4,Fiber optic,2023-04-20,Yes
+CUST-00040,36,40.2,Two year,1,Fiber optic,2021-08-30,No
+CUST-00041,53,89.37,One year,2,No,2022-08-24,Yes
+CUST-00042,5,97.92,Month-to-month,2,Fiber optic,2021-11-12,Yes
+CUST-00043,38,69.05,One year,3,Fiber optic,2020-01-08,No
+CUST-00044,17,80.97,Month-to-month,3,No,2022-12-08,No
+CUST-00045,4,41.27,Month-to-month,3,Fiber optic,2021-03-13,Yes
+CUST-00046,42,67.66,One year,2,DSL,2022-05-21,No
+CUST-00047,58,31.21,Month-to-month,0,DSL,2023-05-14,Yes
+CUST-00048,31,52.14,Month-to-month,3,DSL,2023-07-12,No
+CUST-00049,1,48.48,Month-to-month,2,,2020-06-22,No
+CUST-00050,65,64.46,Month-to-month,0,DSL,2020-06-10,Yes
+CUST-00051,41,113.01,Month-to-month,0,Fiber optic,2021-10-14,Yes
+CUST-00052,57,38.13,Month-to-month,1,Fiber optic,2022-01-21,Yes
+CUST-00053,35,60.14,Month-to-month,2,Fiber optic,2021-05-13,Yes
+CUST-00054,11,81.56,Two year,3,Fiber optic,2023-07-06,Yes
+CUST-00055,46,114.66,Month-to-month,1,DSL,2024-02-08,Yes
+CUST-00056,0,33.31,Two year,0,No,2023-07-31,Yes
+CUST-00057,14,111.79,Month-to-month,2,No,2021-01-10,Yes
+CUST-00058,53,28.11,Month-to-month,3,Fiber optic,2023-01-29,Yes
+CUST-00059,12,68.07,Month-to-month,1,Fiber optic,2024-01-06,Yes
+CUST-00060,42,65.46,Month-to-month,0,DSL,2022-12-01,No
+CUST-00061,68,40.96,Month-to-month,0,Fiber optic,2020-10-23,Yes
+CUST-00062,6,54.75,One year,2,DSL,2023-06-20,Yes
+CUST-00063,68,65.42,One year,1,DSL,2023-06-19,No
+CUST-00064,47,106.52,Month-to-month,2,DSL,2021-04-24,No
+CUST-00065,3,115.51,One year,0,No,2020-05-16,No
+CUST-00066,52,71.89,Month-to-month,2,Fiber optic,2021-11-15,Yes
+CUST-00067,15,,One year,4,DSL,2022-09-21,Yes
+CUST-00068,20,80.82,Two year,3,DSL,2020-07-19,Yes
+CUST-00069,58,54.91,Month-to-month,2,Fiber optic,2022-04-14,No
+CUST-00070,23,39.42,Month-to-month,3,No,2023-03-14,Yes
+CUST-00071,13,61.31,One year,0,DSL,2020-06-17,No
+CUST-00072,48,72.28,Two year,1,,2023-11-20,No
+CUST-00073,49,24.44,Month-to-month,2,DSL,2021-01-31,Yes
+CUST-00074,69,34.58,Month-to-month,3,Fiber optic,2022-11-08,No
+CUST-00075,41,80.02,One year,1,DSL,2021-09-21,Yes
+CUST-00076,35,42.5,Month-to-month,0,Fiber optic,2020-04-25,Yes
+CUST-00077,64,103.73,One year,6,Fiber optic,2020-03-09,Yes
+CUST-00078,69,52.69,Month-to-month,4,No,2022-08-06,No
+CUST-00079,0,,One year,2,DSL,2023-03-03,No
+CUST-00080,50,28.35,Two year,2,DSL,2022-04-14,No
+CUST-00081,36,113.71,Two year,3,Fiber optic,2022-12-04,Yes
+CUST-00082,34,31.8,One year,1,DSL,2021-01-08,No
+CUST-00083,48,34.09,One year,1,DSL,2021-05-06,No
+CUST-00084,3,106.27,Month-to-month,2,Fiber optic,2020-02-09,Yes
+CUST-00085,42,45.43,Month-to-month,4,DSL,2022-12-09,No
+CUST-00086,21,86.6,Month-to-month,3,,2020-12-02,Yes
+CUST-00087,0,101.67,Month-to-month,2,Fiber optic,2020-01-18,Yes
+CUST-00088,10,80.72,Month-to-month,0,Fiber optic,2022-05-29,Yes
+CUST-00089,43,115.75,Two year,3,DSL,2024-01-01,Yes
+CUST-00090,58,90.89,One year,4,Fiber optic,2022-10-01,No
+CUST-00091,23,31.28,One year,2,Fiber optic,2023-05-15,Yes
+CUST-00092,59,75.84,Month-to-month,0,Fiber optic,2020-10-16,Yes
+CUST-00093,2,91.82,Month-to-month,1,Fiber optic,2022-08-27,Yes
+CUST-00094,62,100.2,Month-to-month,4,No,2020-08-29,No
+CUST-00095,35,22.63,Two year,1,Fiber optic,2021-12-29,No
+CUST-00096,67,91.89,Month-to-month,1,No,2023-03-23,No
+CUST-00097,46,102.57,One year,3,,2021-02-22,No
+CUST-00098,20,94.68,Month-to-month,1,Fiber optic,2022-11-08,Yes
+CUST-00099,50,71.23,Month-to-month,1,Fiber optic,2023-06-29,Yes
+CUST-00100,27,65.8,Month-to-month,0,No,2021-02-11,Yes
+CUST-00101,14,74.94,Month-to-month,2,DSL,2021-11-27,Yes
+CUST-00102,41,90.46,Month-to-month,4,,2021-02-21,Yes
+CUST-00103,58,,One year,2,Fiber optic,2023-04-01,No
+CUST-00104,65,81.7,Month-to-month,2,Fiber optic,2021-06-25,No
+CUST-00105,36,108.78,One year,2,No,2022-06-13,No
+CUST-00106,10,90.13,Month-to-month,3,Fiber optic,2023-08-15,Yes
+CUST-00107,43,26.83,Month-to-month,1,No,2021-05-14,No
+CUST-00108,11,70.08,One year,2,,2022-04-16,No
+CUST-00109,2,48.65,One year,2,Fiber optic,2023-06-13,Yes
+CUST-00110,51,48.52,Month-to-month,0,Fiber optic,2022-07-28,Yes
+CUST-00111,32,55.59,Month-to-month,3,DSL,2022-12-24,Yes
+CUST-00112,54,51.47,Month-to-month,1,No,2022-03-17,Yes
+CUST-00113,0,77.86,One year,0,No,2020-06-26,No
+CUST-00114,38,88.36,Month-to-month,1,Fiber optic,2021-12-14,No
+CUST-00115,19,46.87,One year,1,DSL,2020-07-31,Yes
+CUST-00116,46,32.98,Month-to-month,5,No,2021-08-07,No
+CUST-00117,42,25.88,Month-to-month,1,DSL,2021-08-05,Yes
+CUST-00118,56,77.58,One year,1,Fiber optic,2022-02-27,Yes
+CUST-00119,60,38.61,Month-to-month,4,Fiber optic,2020-12-30,Yes
+CUST-00120,30,20.92,Month-to-month,1,Fiber optic,2022-08-11,Yes
+CUST-00121,24,112.78,Month-to-month,2,DSL,2022-10-22,No
+CUST-00122,2,73.71,Two year,3,Fiber optic,2023-10-17,No
+CUST-00123,3,29.24,Month-to-month,2,Fiber optic,2020-12-14,Yes
+CUST-00124,13,104.29,Month-to-month,1,,2022-12-25,Yes
+CUST-00125,40,118.32,Month-to-month,2,Fiber optic,2023-09-25,Yes
+CUST-00126,19,64.86,Month-to-month,1,DSL,2023-04-13,No
+CUST-00127,26,24.25,Month-to-month,0,Fiber optic,2022-01-04,Yes
+CUST-00128,66,31.75,Month-to-month,2,DSL,2023-09-08,No
+CUST-00129,52,58.17,One year,0,Fiber optic,2021-02-04,No
+CUST-00130,67,108.55,Month-to-month,1,Fiber optic,2021-07-13,Yes
+CUST-00131,61,34.8,Two year,2,Fiber optic,2021-04-15,No
+CUST-00132,14,102.4,Month-to-month,2,DSL,2020-09-05,Yes
+CUST-00133,4,21.5,Month-to-month,3,Fiber optic,2023-07-20,Yes
+CUST-00134,67,65.74,Month-to-month,1,No,2021-08-10,No
+CUST-00135,11,84.44,Month-to-month,1,DSL,2023-11-29,No
+CUST-00136,56,26.04,Month-to-month,4,DSL,2020-07-21,No
+CUST-00137,16,81.48,Two year,1,No,2023-10-16,No
+CUST-00138,24,114.44,Two year,1,Fiber optic,2021-09-25,No
+CUST-00139,29,36.03,Month-to-month,1,No,2020-05-22,Yes
+CUST-00140,21,92.96,Month-to-month,1,,2020-06-15,Yes
+CUST-00141,25,80.91,Month-to-month,4,No,2021-10-13,No
+CUST-00142,60,38.51,One year,1,Fiber optic,2022-11-03,No
+CUST-00143,61,20.62,Month-to-month,3,No,2021-05-22,Yes
+CUST-00144,33,20.93,Month-to-month,2,Fiber optic,2023-07-04,No
+CUST-00145,32,73.21,Month-to-month,3,DSL,2022-07-25,Yes
+CUST-00146,70,114.28,One year,1,No,2022-10-28,No
+CUST-00147,31,84.43,Month-to-month,3,No,2021-01-31,Yes
+CUST-00148,13,91.43,Two year,1,DSL,2023-02-22,No
+CUST-00149,71,69.39,Month-to-month,2,Fiber optic,2022-02-08,No
+CUST-00150,56,78.19,Month-to-month,2,DSL,2023-03-16,No
+CUST-00151,24,,One year,2,,2020-02-14,No
+CUST-00152,41,107.68,Month-to-month,0,DSL,2023-09-09,No
+CUST-00153,18,96.08,Month-to-month,2,Fiber optic,2021-03-06,Yes
+CUST-00154,40,119.82,Month-to-month,1,DSL,2020-11-18,No
+CUST-00155,54,49.77,Month-to-month,5,No,2022-07-07,Yes
+CUST-00156,11,42.7,Month-to-month,3,DSL,2021-09-28,Yes
+CUST-00157,38,32.52,Two year,5,Fiber optic,2021-03-21,No
+CUST-00158,1,116.42,Month-to-month,3,DSL,2023-07-22,Yes
+CUST-00159,44,98.09,Month-to-month,3,Fiber optic,2020-06-11,No
+CUST-00160,24,36.63,One year,4,DSL,2021-04-02,No
+CUST-00161,67,75.27,Month-to-month,2,Fiber optic,2022-10-15,No
+CUST-00162,3,61.38,One year,1,Fiber optic,2021-07-17,No
+CUST-00163,35,35.15,Month-to-month,5,Fiber optic,2021-05-06,No
+CUST-00164,61,36.21,Month-to-month,2,Fiber optic,2020-11-19,Yes
+CUST-00165,69,116.35,Month-to-month,6,Fiber optic,2022-08-30,No
+CUST-00166,43,50.5,Two year,4,Fiber optic,2022-03-20,Yes
+CUST-00167,32,114.14,Month-to-month,0,DSL,2022-05-30,Yes
+CUST-00168,11,27.56,Two year,2,Fiber optic,2022-10-04,No
+CUST-00169,10,66.08,Month-to-month,0,DSL,2020-10-12,Yes
+CUST-00170,54,32.96,Month-to-month,0,DSL,2022-09-08,No
+CUST-00171,37,20.48,Month-to-month,2,Fiber optic,2024-02-07,No
+CUST-00172,28,75.38,Two year,3,DSL,2020-02-22,No
+CUST-00173,2,31.39,One year,5,Fiber optic,2022-11-21,Yes
+CUST-00174,27,92.2,Month-to-month,4,DSL,2020-06-04,Yes
+CUST-00175,23,89.81,Month-to-month,2,DSL,2022-06-14,Yes
+CUST-00176,53,37.63,Month-to-month,2,No,2021-06-04,Yes
+CUST-00177,51,114.17,Month-to-month,1,Fiber optic,2021-10-19,Yes
+CUST-00178,46,92.1,Month-to-month,2,No,2020-10-07,Yes
+CUST-00179,20,49.8,One year,2,,2021-09-14,Yes
+CUST-00180,53,90.92,Month-to-month,2,DSL,2020-01-07,Yes
+CUST-00181,29,93.19,Month-to-month,2,DSL,2023-01-19,No
+CUST-00182,67,54.22,Month-to-month,3,No,2020-05-19,Yes
+CUST-00183,35,57.56,Month-to-month,3,Fiber optic,2021-03-20,Yes
+CUST-00184,39,55.91,Month-to-month,1,No,2021-05-10,Yes
+CUST-00185,9,81.66,Month-to-month,1,Fiber optic,2023-05-13,No
+CUST-00186,41,110.04,Month-to-month,2,DSL,2023-01-24,No
+CUST-00187,23,37.32,Month-to-month,3,No,2020-12-02,Yes
+CUST-00188,3,,Month-to-month,4,DSL,2022-09-26,Yes
+CUST-00189,46,22.77,Month-to-month,0,No,2020-01-30,Yes
+CUST-00190,50,86.03,Month-to-month,2,Fiber optic,2021-12-28,No
+CUST-00191,3,61.44,Month-to-month,4,DSL,2023-02-07,No
+CUST-00192,31,99.13,Month-to-month,2,DSL,2023-08-09,Yes
+CUST-00193,9,92.12,Month-to-month,2,Fiber optic,2020-08-28,No
+CUST-00194,10,68.01,Two year,2,No,2024-02-06,Yes
+CUST-00195,27,84.39,Two year,2,Fiber optic,2020-12-23,Yes
+CUST-00196,45,70.18,Month-to-month,2,DSL,2023-11-26,Yes
+CUST-00197,71,101.15,Month-to-month,2,DSL,2021-11-16,No
+CUST-00198,39,67.61,One year,3,,2023-02-16,Yes
+CUST-00199,61,72.32,Month-to-month,4,DSL,2023-12-01,No
+CUST-00200,44,,Month-to-month,0,Fiber optic,2020-11-11,No
+CUST-00201,34,80.5,Month-to-month,0,Fiber optic,2022-10-23,No
+CUST-00202,34,50.29,Month-to-month,3,Fiber optic,2023-04-13,Yes
+CUST-00203,33,77.73,Month-to-month,1,No,2021-11-11,No
+CUST-00204,5,36.97,One year,1,DSL,2021-03-10,No
+CUST-00205,36,35.95,One year,2,Fiber optic,2024-01-13,Yes
+CUST-00206,0,61.7,Two year,1,Fiber optic,2023-03-25,No
+CUST-00207,34,62.68,Month-to-month,2,DSL,2021-03-04,Yes
+CUST-00208,69,46.81,Month-to-month,2,DSL,2023-06-12,No
+CUST-00209,53,33.16,Two year,1,DSL,2020-11-28,No
+CUST-00210,62,23.92,Two year,1,No,2020-04-21,No
+CUST-00211,8,22.52,One year,3,Fiber optic,2023-05-17,Yes
+CUST-00212,61,47.16,Two year,5,Fiber optic,2020-03-24,Yes
+CUST-00213,1,66.19,Month-to-month,3,Fiber optic,2022-12-12,Yes
+CUST-00214,35,92.62,Two year,2,No,2023-04-14,No
+CUST-00215,40,67.49,Two year,3,,2022-05-31,No
+CUST-00216,36,110.41,Month-to-month,2,DSL,2021-11-02,Yes
+CUST-00217,48,23.52,Month-to-month,2,Fiber optic,2023-04-30,No
+CUST-00218,25,38.07,Two year,3,No,2024-01-14,Yes
+CUST-00219,67,53.85,One year,1,No,2020-10-07,No
+CUST-00220,35,77.75,One year,1,DSL,2020-04-25,Yes
+CUST-00221,30,105.27,One year,3,Fiber optic,2022-11-03,Yes
+CUST-00222,29,55.02,Month-to-month,0,Fiber optic,2020-05-17,Yes
+CUST-00223,33,46.8,Two year,4,Fiber optic,2024-01-30,No
+CUST-00224,18,26.19,Month-to-month,2,Fiber optic,2021-01-01,Yes
+CUST-00225,17,102.13,Month-to-month,1,Fiber optic,2023-10-11,Yes
+CUST-00226,2,57.97,One year,4,DSL,2022-04-14,Yes
+CUST-00227,69,77.16,One year,4,Fiber optic,2023-08-30,No
+CUST-00228,12,118.36,Month-to-month,4,Fiber optic,2021-07-06,Yes
+CUST-00229,44,20.16,Month-to-month,2,DSL,2021-08-22,No
+CUST-00230,66,34.55,Month-to-month,0,DSL,2023-10-12,No
+CUST-00231,39,97.91,Month-to-month,2,Fiber optic,2021-12-17,No
+CUST-00232,39,100.51,One year,2,DSL,2020-04-08,No
+CUST-00233,22,96.92,Month-to-month,1,Fiber optic,2023-10-24,No
+CUST-00234,30,73.7,Month-to-month,3,DSL,2020-09-26,Yes
+CUST-00235,17,117.89,Month-to-month,2,Fiber optic,2020-10-19,Yes
+CUST-00236,70,59.62,Month-to-month,1,No,2020-10-25,No
+CUST-00237,71,80.19,One year,2,Fiber optic,2023-12-17,No
+CUST-00238,18,26.34,Month-to-month,3,No,2023-12-22,Yes
+CUST-00239,43,60.99,Month-to-month,1,Fiber optic,2022-04-15,Yes
+CUST-00240,49,92.25,Month-to-month,0,DSL,2021-12-17,No
+CUST-00241,41,43.87,Month-to-month,3,No,2023-03-15,Yes
+CUST-00242,46,114.38,Two year,1,DSL,2021-11-29,Yes
+CUST-00243,21,88.68,Month-to-month,0,No,2023-09-26,Yes
+CUST-00244,28,48.76,Two year,2,Fiber optic,2020-02-15,No
+CUST-00245,58,96.9,Month-to-month,4,Fiber optic,2020-10-15,Yes
+CUST-00246,0,28.32,Month-to-month,1,Fiber optic,2021-01-05,No
+CUST-00247,63,117.48,Two year,4,Fiber optic,2022-04-09,No
+CUST-00248,16,24.93,Month-to-month,2,DSL,2020-09-17,No
+CUST-00249,36,,Month-to-month,1,Fiber optic,2020-10-18,Yes
+CUST-00250,24,45.29,One year,1,DSL,2021-12-27,No
+CUST-00251,63,95.78,Month-to-month,2,Fiber optic,2023-04-18,Yes
+CUST-00252,67,20.01,Two year,3,Fiber optic,2021-10-05,Yes
+CUST-00253,51,45.42,Two year,1,Fiber optic,2020-06-29,No
+CUST-00254,8,94.91,Month-to-month,0,Fiber optic,2022-01-13,Yes
+CUST-00255,56,73.23,One year,2,No,2020-02-28,Yes
+CUST-00256,32,31.5,Two year,2,Fiber optic,2021-06-17,Yes
+CUST-00257,19,59.36,Month-to-month,2,DSL,2021-12-20,No
+CUST-00258,71,57.55,One year,2,No,2021-01-18,No
+CUST-00259,13,76.82,One year,2,DSL,2021-10-27,No
+CUST-00260,58,86.8,Month-to-month,1,Fiber optic,2020-11-06,Yes
+CUST-00261,55,104.08,One year,4,DSL,2021-12-19,Yes
+CUST-00262,64,69.72,Month-to-month,1,DSL,2020-02-02,No
+CUST-00263,36,59.2,Month-to-month,1,No,2023-07-28,Yes
+CUST-00264,25,34.4,Two year,3,DSL,2021-05-23,No
+CUST-00265,32,100.48,One year,2,DSL,2022-10-25,Yes
+CUST-00266,42,91.34,Two year,3,Fiber optic,2020-05-06,Yes
+CUST-00267,14,60.87,Two year,2,Fiber optic,2023-10-17,No
+CUST-00268,28,71.84,Month-to-month,2,DSL,2023-06-05,Yes
+CUST-00269,20,86.52,One year,3,Fiber optic,2021-05-18,Yes
+CUST-00270,68,,One year,1,No,2021-12-28,Yes
+CUST-00271,22,22.72,One year,1,Fiber optic,2021-05-17,No
+CUST-00272,7,51.75,Month-to-month,3,DSL,2023-01-18,Yes
+CUST-00273,61,79.56,Month-to-month,1,No,2020-02-10,Yes
+CUST-00274,13,68.66,Month-to-month,2,No,2022-01-02,Yes
+CUST-00275,5,89.26,Month-to-month,1,,2023-09-19,Yes
+CUST-00276,0,101.97,One year,1,Fiber optic,2022-12-10,Yes
+CUST-00277,8,68.84,One year,1,No,2021-12-13,No
+CUST-00278,53,33.43,Month-to-month,0,Fiber optic,2020-04-02,Yes
+CUST-00279,11,105.06,Month-to-month,1,Fiber optic,2021-08-02,Yes
+CUST-00280,4,77.5,Month-to-month,3,DSL,2022-02-24,Yes
+CUST-00281,39,93.99,Month-to-month,0,DSL,2022-01-19,Yes
+CUST-00282,45,90.47,Month-to-month,2,No,2022-05-29,Yes
+CUST-00283,26,116.82,One year,3,No,2021-01-27,No
+CUST-00284,52,49.53,Two year,1,Fiber optic,2021-07-28,No
+CUST-00285,49,90.53,One year,2,No,2024-01-31,No
+CUST-00286,51,56.57,Month-to-month,1,Fiber optic,2021-08-03,No
+CUST-00287,18,59.54,Two year,1,No,2023-06-15,No
+CUST-00288,34,43.06,Month-to-month,2,No,2023-07-15,Yes
+CUST-00289,51,54.4,Month-to-month,1,Fiber optic,2020-01-26,Yes
+CUST-00290,30,114.83,One year,1,DSL,2021-09-08,No
+CUST-00291,53,49.26,Month-to-month,1,No,2023-12-11,Yes
+CUST-00292,58,44.6,Month-to-month,0,No,2023-10-05,Yes
+CUST-00293,43,78.31,Month-to-month,1,No,2022-01-30,Yes
+CUST-00294,55,45.8,One year,2,Fiber optic,2021-01-24,No
+CUST-00295,18,67.34,Month-to-month,0,DSL,2023-07-04,Yes
+CUST-00296,45,103.42,Month-to-month,3,DSL,2022-01-29,No
+CUST-00297,65,43.04,Month-to-month,3,No,2024-02-08,Yes
+CUST-00298,70,62.67,Month-to-month,0,Fiber optic,2022-11-18,Yes
+CUST-00299,53,81.05,One year,3,No,2021-03-28,No
+CUST-00300,48,74.56,Month-to-month,2,Fiber optic,2023-04-14,No
+CUST-00301,59,117.47,One year,5,No,2021-03-10,No
+CUST-00302,26,88.04,Month-to-month,1,DSL,2023-02-15,Yes
+CUST-00303,35,93.99,One year,2,DSL,2021-02-25,No
+CUST-00304,58,116.7,Two year,1,No,2021-04-25,No
+CUST-00305,49,61.44,Month-to-month,5,Fiber optic,2020-09-30,Yes
+CUST-00306,44,55.54,Month-to-month,2,Fiber optic,2021-09-19,No
+CUST-00307,13,24.39,One year,2,Fiber optic,2020-10-31,Yes
+CUST-00308,70,38.42,Month-to-month,2,DSL,2021-01-19,No
+CUST-00309,38,43.72,Month-to-month,1,No,2021-01-18,No
+CUST-00310,39,38.35,Two year,0,DSL,2022-05-08,No
+CUST-00311,8,95.48,One year,3,No,2021-04-05,Yes
+CUST-00312,13,73.59,One year,2,DSL,2021-09-26,No
+CUST-00313,7,86.76,Two year,4,DSL,2020-02-13,Yes
+CUST-00314,22,102.05,Month-to-month,1,DSL,2021-06-21,Yes
+CUST-00315,8,43.08,Month-to-month,1,DSL,2022-05-04,Yes
+CUST-00316,6,52.59,One year,1,Fiber optic,2021-11-15,No
+CUST-00317,71,,One year,1,Fiber optic,2022-05-16,No
+CUST-00318,66,59.28,Month-to-month,0,Fiber optic,2023-12-12,No
+CUST-00319,60,22.93,Month-to-month,2,No,2023-01-05,Yes
+CUST-00320,16,63.5,Month-to-month,2,Fiber optic,2020-03-27,No
+CUST-00321,56,110.83,Two year,3,Fiber optic,2022-06-11,Yes
+CUST-00322,23,60.9,Month-to-month,1,Fiber optic,2023-01-14,Yes
+CUST-00323,24,53.22,One year,0,DSL,2023-07-14,Yes
+CUST-00324,4,118.95,Two year,1,Fiber optic,2023-04-27,No
+CUST-00325,49,84.44,Month-to-month,1,No,2021-05-11,No
+CUST-00326,30,56.6,One year,1,DSL,2020-11-23,No
+CUST-00327,54,30.2,Month-to-month,1,DSL,2023-06-01,Yes
+CUST-00328,25,98.78,Month-to-month,2,,2023-02-22,Yes
+CUST-00329,20,90.81,Two year,3,Fiber optic,2023-07-14,Yes
+CUST-00330,57,112.19,Two year,2,DSL,2023-06-05,No
+CUST-00331,23,,Month-to-month,3,Fiber optic,2020-05-11,Yes
+CUST-00332,27,31.49,One year,1,Fiber optic,2020-12-14,Yes
+CUST-00333,29,92.41,Month-to-month,4,Fiber optic,2023-03-01,No
+CUST-00334,33,40.34,One year,6,DSL,2021-01-15,Yes
+CUST-00335,53,37.61,Two year,2,DSL,2022-09-10,No
+CUST-00336,51,51.98,Month-to-month,4,Fiber optic,2021-10-05,No
+CUST-00337,7,101.68,One year,4,DSL,2022-05-04,Yes
+CUST-00338,9,73.95,Two year,2,Fiber optic,2022-07-17,No
+CUST-00339,54,24.59,Month-to-month,0,DSL,2020-02-04,Yes
+CUST-00340,0,66.39,Two year,1,Fiber optic,2023-06-15,No
+CUST-00341,36,88.4,One year,3,DSL,2023-07-01,No
+CUST-00342,20,73.84,Month-to-month,2,DSL,2022-07-05,Yes
+CUST-00343,3,77.25,Month-to-month,2,No,2021-12-05,No
+CUST-00344,42,42.48,Two year,1,Fiber optic,2023-06-09,Yes
+CUST-00345,65,104.77,One year,3,Fiber optic,2020-10-14,Yes
+CUST-00346,20,76.14,Month-to-month,2,DSL,2023-10-15,Yes
+CUST-00347,36,91.32,Month-to-month,2,DSL,2021-07-26,Yes
+CUST-00348,68,118.19,Two year,4,Fiber optic,2020-08-02,No
+CUST-00349,47,62.82,Month-to-month,1,DSL,2023-05-29,Yes
+CUST-00350,10,108.11,Month-to-month,2,DSL,2022-03-25,Yes
+CUST-00351,43,20.73,One year,0,DSL,2023-02-24,No
+CUST-00352,63,,One year,1,Fiber optic,2022-09-14,No
+CUST-00353,31,79.03,One year,0,,2023-01-02,No
+CUST-00354,20,51.14,Month-to-month,1,No,2020-08-11,Yes
+CUST-00355,70,44.83,Month-to-month,2,No,2022-12-13,No
+CUST-00356,9,47.79,One year,4,DSL,2020-09-28,No
+CUST-00357,60,51.84,Month-to-month,2,No,2020-08-16,Yes
+CUST-00358,35,92.89,Month-to-month,1,DSL,2023-11-24,No
+CUST-00359,18,76.92,Month-to-month,3,No,2021-05-25,Yes
+CUST-00360,43,98.9,Month-to-month,3,DSL,2021-02-11,No
+CUST-00361,3,103.02,Month-to-month,3,DSL,2022-08-23,Yes
+CUST-00362,12,104.29,Month-to-month,0,Fiber optic,2021-10-03,Yes
+CUST-00363,58,,One year,2,DSL,2022-11-10,No
+CUST-00364,1,62.13,Month-to-month,0,DSL,2021-01-25,Yes
+CUST-00365,0,112.63,Month-to-month,1,Fiber optic,2023-08-28,Yes
+CUST-00366,39,86.18,Two year,4,DSL,2022-06-23,No
+CUST-00367,24,28.05,Month-to-month,1,DSL,2021-05-29,No
+CUST-00368,58,74.22,Month-to-month,2,Fiber optic,2020-06-11,No
+CUST-00369,36,55.6,One year,0,DSL,2021-09-14,Yes
+CUST-00370,69,118.74,Month-to-month,4,Fiber optic,2021-01-02,Yes
+CUST-00371,6,21.37,One year,1,Fiber optic,2023-03-13,No
+CUST-00372,3,81.22,One year,5,Fiber optic,2023-12-27,Yes
+CUST-00373,40,92.36,Two year,5,DSL,2021-01-01,Yes
+CUST-00374,60,48.89,Month-to-month,6,Fiber optic,2023-10-18,Yes
+CUST-00375,33,117.36,Month-to-month,4,DSL,2021-08-14,Yes
+CUST-00376,28,105.95,Two year,3,Fiber optic,2023-12-17,No
+CUST-00377,68,111.57,One year,4,DSL,2022-04-30,No
+CUST-00378,26,21.92,Month-to-month,1,Fiber optic,2020-10-16,Yes
+CUST-00379,51,76.99,One year,1,No,2020-07-03,No
+CUST-00380,53,49.47,Month-to-month,2,No,2020-11-27,Yes
+CUST-00381,69,104.9,Month-to-month,3,Fiber optic,2022-05-31,Yes
+CUST-00382,33,83.28,Month-to-month,0,Fiber optic,2022-11-17,Yes
+CUST-00383,7,73.89,Month-to-month,3,Fiber optic,2020-10-06,Yes
+CUST-00384,7,31.46,Month-to-month,0,DSL,2021-04-03,Yes
+CUST-00385,67,74.02,One year,0,DSL,2021-07-09,No
+CUST-00386,67,83.19,Month-to-month,1,Fiber optic,2023-10-28,No
+CUST-00387,71,115.59,Two year,1,Fiber optic,2023-02-14,No
+CUST-00388,0,78.51,One year,2,Fiber optic,2022-04-02,No
+CUST-00389,5,116.74,Month-to-month,1,Fiber optic,2020-06-30,Yes
+CUST-00390,30,116.16,One year,3,DSL,2024-01-17,Yes
+CUST-00391,7,85.02,One year,2,Fiber optic,2020-02-16,No
+CUST-00392,21,70.59,Month-to-month,2,Fiber optic,2023-11-05,No
+CUST-00393,8,66.6,Month-to-month,1,No,2023-02-28,Yes
+CUST-00394,43,109.04,Month-to-month,1,DSL,2021-12-30,Yes
+CUST-00395,46,22.83,Month-to-month,2,No,2020-12-04,No
+CUST-00396,0,31.38,Month-to-month,1,DSL,2022-11-12,Yes
+CUST-00397,51,30.21,One year,2,Fiber optic,2021-03-07,No
+CUST-00398,38,95.69,Month-to-month,2,DSL,2020-10-13,Yes
+CUST-00399,26,53.97,Month-to-month,2,Fiber optic,2022-12-27,No
+CUST-00400,32,83.8,One year,2,Fiber optic,2023-03-06,No
+CUST-00401,70,80.38,Month-to-month,1,Fiber optic,2023-04-14,No
+CUST-00402,44,58.58,Two year,3,DSL,2022-07-14,No
+CUST-00403,59,73.16,Two year,2,DSL,2023-12-29,No
+CUST-00404,57,84.51,Month-to-month,0,No,2023-07-30,No
+CUST-00405,50,114.1,Two year,2,Fiber optic,2020-02-15,No
+CUST-00406,45,77.56,Month-to-month,6,DSL,2022-05-06,No
+CUST-00407,4,81.44,One year,3,DSL,2022-04-24,Yes
+CUST-00408,57,26.79,Two year,4,DSL,2020-07-22,No
+CUST-00409,17,115.22,Month-to-month,2,No,2023-08-08,No
+CUST-00410,35,72.81,Month-to-month,2,Fiber optic,2021-02-26,No
+CUST-00411,66,100.13,Month-to-month,3,DSL,2020-03-07,No
+CUST-00412,20,25.03,Two year,1,DSL,2022-07-25,Yes
+CUST-00413,45,62.09,Month-to-month,2,No,2023-09-15,No
+CUST-00414,57,45.7,Month-to-month,2,Fiber optic,2021-04-01,Yes
+CUST-00415,36,46.7,Month-to-month,1,DSL,2021-10-12,No
+CUST-00416,62,99.15,Month-to-month,1,Fiber optic,2021-06-13,Yes
+CUST-00417,4,82.39,One year,2,Fiber optic,2023-12-20,Yes
+CUST-00418,30,63.97,Two year,3,Fiber optic,2020-05-25,Yes
+CUST-00419,35,21.06,One year,1,Fiber optic,2021-06-12,No
+CUST-00420,55,116.49,Two year,2,DSL,2023-03-30,No
+CUST-00421,26,116.2,Month-to-month,1,DSL,2020-04-11,Yes
+CUST-00422,22,41.76,One year,2,Fiber optic,2023-03-03,No
+CUST-00423,51,24.13,One year,1,DSL,2023-01-02,No
+CUST-00424,46,73.02,One year,0,Fiber optic,2020-09-28,No
+CUST-00425,61,115.14,One year,0,DSL,2020-10-04,No
+CUST-00426,60,111.04,Month-to-month,2,No,2022-07-19,Yes
+CUST-00427,47,78.47,Two year,1,Fiber optic,2022-07-17,No
+CUST-00428,0,50.35,Month-to-month,0,Fiber optic,2022-03-01,Yes
+CUST-00429,10,53.0,Month-to-month,1,Fiber optic,2020-05-17,Yes
+CUST-00430,13,109.79,Month-to-month,1,Fiber optic,2021-02-04,Yes
+CUST-00431,71,69.18,One year,2,Fiber optic,2023-12-05,No
+CUST-00432,6,33.11,Month-to-month,3,DSL,2022-05-25,Yes
+CUST-00433,45,44.84,Two year,4,No,2021-10-21,No
+CUST-00434,30,47.68,Month-to-month,3,Fiber optic,2021-05-27,Yes
+CUST-00435,15,32.35,Month-to-month,3,Fiber optic,2022-05-27,Yes
+CUST-00436,41,,Two year,5,No,2020-06-06,Yes
+CUST-00437,38,111.61,Two year,0,Fiber optic,2022-10-20,No
+CUST-00438,53,86.88,Month-to-month,1,DSL,2021-12-01,Yes
+CUST-00439,43,27.25,One year,2,DSL,2023-04-08,No
+CUST-00440,7,20.55,One year,0,Fiber optic,2022-02-28,Yes
+CUST-00441,65,47.62,Two year,1,Fiber optic,2021-03-10,No
+CUST-00442,41,56.27,Month-to-month,1,Fiber optic,2021-10-23,No
+CUST-00443,66,97.67,Two year,3,Fiber optic,2023-05-06,No
+CUST-00444,31,116.7,One year,1,DSL,2021-09-18,Yes
+CUST-00445,50,58.76,Month-to-month,0,,2020-11-16,No
+CUST-00446,46,88.67,One year,2,No,2021-08-06,Yes
+CUST-00447,33,119.49,Month-to-month,1,DSL,2023-06-03,No
+CUST-00448,12,94.57,Month-to-month,1,Fiber optic,2022-05-01,No
+CUST-00449,66,83.62,One year,1,DSL,2023-04-17,No
+CUST-00450,10,27.81,One year,2,No,2023-11-05,No
+CUST-00451,27,52.32,Two year,3,DSL,2022-06-22,No
+CUST-00452,56,111.34,Month-to-month,2,DSL,2022-08-10,Yes
+CUST-00453,65,40.1,Two year,2,DSL,2021-10-24,No
+CUST-00454,64,104.36,Month-to-month,2,Fiber optic,2020-11-24,No
+CUST-00455,69,89.63,One year,3,DSL,2022-12-24,No
+CUST-00456,34,56.63,Two year,1,DSL,2021-12-31,No
+CUST-00457,3,72.92,One year,6,No,2022-07-06,Yes
+CUST-00458,60,74.28,One year,2,Fiber optic,2022-12-08,No
+CUST-00459,37,91.41,One year,0,DSL,2022-01-08,Yes
+CUST-00460,43,71.66,Two year,3,No,2021-08-11,No
+CUST-00461,70,33.31,Two year,6,Fiber optic,2023-03-17,No
+CUST-00462,20,97.35,Two year,1,DSL,2023-12-02,Yes
+CUST-00463,6,60.63,Month-to-month,2,No,2022-06-03,Yes
+CUST-00464,28,116.31,Two year,1,Fiber optic,2020-12-19,No
+CUST-00465,6,48.35,Month-to-month,0,No,2021-09-12,Yes
+CUST-00466,66,46.31,One year,3,DSL,2022-05-12,Yes
+CUST-00467,69,53.35,Month-to-month,0,Fiber optic,2020-05-20,No
+CUST-00468,54,77.23,Month-to-month,2,DSL,2023-08-08,No
+CUST-00469,21,109.49,Month-to-month,2,DSL,2024-01-27,Yes
+CUST-00470,31,37.63,Month-to-month,5,DSL,2023-08-20,No
+CUST-00471,35,47.97,One year,0,Fiber optic,2023-12-11,No
+CUST-00472,8,78.17,Two year,3,Fiber optic,2022-01-09,Yes
+CUST-00473,25,65.43,Month-to-month,3,DSL,2021-04-12,Yes
+CUST-00474,21,64.73,Month-to-month,1,DSL,2022-05-28,Yes
+CUST-00475,45,102.07,One year,0,DSL,2021-10-31,No
+CUST-00476,16,112.39,Month-to-month,1,Fiber optic,2022-01-15,Yes
+CUST-00477,25,68.13,Month-to-month,5,Fiber optic,2023-03-27,Yes
+CUST-00478,37,88.74,Month-to-month,3,Fiber optic,2022-11-26,Yes
+CUST-00479,1,100.11,Month-to-month,2,DSL,2023-08-15,Yes
+CUST-00480,5,71.84,Month-to-month,4,Fiber optic,2023-12-31,Yes
+CUST-00481,70,49.43,Month-to-month,3,DSL,2021-06-25,Yes
+CUST-00482,12,83.81,Month-to-month,1,No,2021-08-05,No
+CUST-00483,54,78.51,Month-to-month,0,Fiber optic,2023-09-26,Yes
+CUST-00484,62,110.16,Month-to-month,3,Fiber optic,2020-12-04,Yes
+CUST-00485,71,25.24,Two year,3,No,2023-09-09,No
+CUST-00486,45,111.01,Month-to-month,0,Fiber optic,2020-03-14,No
+CUST-00487,5,73.44,One year,2,No,2023-01-04,Yes
+CUST-00488,47,21.57,Month-to-month,1,Fiber optic,2020-07-06,Yes
+CUST-00489,59,54.47,Two year,2,No,2020-12-28,Yes
+CUST-00490,42,92.43,Month-to-month,4,DSL,2023-05-30,No
+CUST-00491,67,68.84,One year,2,Fiber optic,2023-07-16,No
+CUST-00492,10,118.02,Month-to-month,2,DSL,2023-02-17,Yes
+CUST-00493,57,62.26,Month-to-month,0,DSL,2022-09-28,No
+CUST-00494,3,52.66,One year,3,No,2021-12-21,Yes
+CUST-00495,69,102.17,Two year,2,Fiber optic,2020-08-13,No
+CUST-00496,58,74.79,Month-to-month,3,Fiber optic,2022-12-15,Yes
+CUST-00497,4,88.23,Month-to-month,3,No,2022-12-01,Yes
+CUST-00498,17,100.57,Month-to-month,3,Fiber optic,2023-08-23,No
+CUST-00499,69,87.14,Month-to-month,1,DSL,2021-01-10,No
+CUST-00500,63,62.24,One year,1,DSL,2023-03-24,No
+CUST-00501,24,32.48,Two year,0,Fiber optic,2023-10-02,No
+CUST-00502,3,78.02,One year,4,DSL,2023-11-18,No
+CUST-00503,69,109.74,Month-to-month,3,Fiber optic,2021-01-22,No
+CUST-00504,40,61.89,Month-to-month,2,Fiber optic,2021-03-25,Yes
+CUST-00505,36,111.07,Month-to-month,3,DSL,2021-09-13,Yes
+CUST-00506,58,70.35,Month-to-month,0,Fiber optic,2023-03-30,No
+CUST-00507,49,82.08,Month-to-month,2,DSL,2023-05-09,No
+CUST-00508,55,103.3,Two year,0,Fiber optic,2022-07-29,No
+CUST-00509,24,76.46,Month-to-month,1,Fiber optic,2021-09-19,No
+CUST-00510,33,29.1,Two year,3,DSL,2021-08-21,Yes
+CUST-00511,18,118.1,Two year,2,DSL,2022-02-04,Yes
+CUST-00512,7,44.58,Month-to-month,2,No,2023-10-19,Yes
+CUST-00513,53,91.05,One year,3,Fiber optic,2022-09-14,Yes
+CUST-00514,46,70.51,Month-to-month,4,Fiber optic,2020-09-18,Yes
+CUST-00515,33,67.88,Month-to-month,3,Fiber optic,2021-10-31,No
+CUST-00516,29,44.39,Month-to-month,1,No,2020-04-16,No
+CUST-00517,12,92.22,Month-to-month,4,DSL,2023-12-30,Yes
+CUST-00518,46,31.28,Month-to-month,4,Fiber optic,2022-09-16,No
+CUST-00519,32,119.05,Month-to-month,3,DSL,2021-12-04,No
+CUST-00520,34,104.54,Month-to-month,2,Fiber optic,2021-11-27,No
+CUST-00521,25,73.45,One year,6,No,2023-06-09,No
+CUST-00522,46,62.46,Month-to-month,3,DSL,2021-02-07,No
+CUST-00523,52,48.65,Two year,3,Fiber optic,2020-12-16,Yes
+CUST-00524,64,70.16,Month-to-month,1,Fiber optic,2021-10-22,Yes
+CUST-00525,18,107.94,Two year,1,Fiber optic,2020-06-16,Yes
+CUST-00526,4,47.5,One year,5,Fiber optic,2021-05-10,No
+CUST-00527,7,70.05,Month-to-month,2,Fiber optic,2021-04-30,No
+CUST-00528,3,43.45,Month-to-month,0,No,2020-03-26,Yes
+CUST-00529,48,53.71,Month-to-month,4,Fiber optic,2021-11-13,Yes
+CUST-00530,37,39.03,One year,1,No,2022-12-24,Yes
+CUST-00531,48,119.05,One year,4,No,2023-09-24,Yes
+CUST-00532,51,77.15,Month-to-month,1,Fiber optic,2023-07-23,No
+CUST-00533,49,93.28,Month-to-month,3,Fiber optic,2021-11-29,Yes
+CUST-00534,71,29.82,Two year,2,Fiber optic,2021-06-08,Yes
+CUST-00535,49,56.61,Month-to-month,2,DSL,2023-10-05,No
+CUST-00536,29,109.26,One year,2,DSL,2023-11-09,No
+CUST-00537,3,28.44,Month-to-month,3,Fiber optic,2021-03-30,Yes
+CUST-00538,65,36.55,Two year,3,Fiber optic,2023-07-23,No
+CUST-00539,20,82.54,Month-to-month,3,DSL,2021-02-04,No
+CUST-00540,42,82.28,Two year,1,DSL,2020-05-22,No
+CUST-00541,28,103.82,Month-to-month,0,Fiber optic,2020-03-02,Yes
+CUST-00542,26,,One year,4,DSL,2020-10-12,No
+CUST-00543,52,34.2,Two year,2,Fiber optic,2022-03-28,No
+CUST-00544,48,45.94,One year,4,Fiber optic,2020-05-27,No
+CUST-00545,66,62.75,One year,0,No,2022-11-11,No
+CUST-00546,9,20.09,Month-to-month,2,DSL,2022-07-09,No
+CUST-00547,2,26.98,Month-to-month,1,No,2023-01-13,Yes
+CUST-00548,68,42.65,Month-to-month,2,No,2020-08-09,No
+CUST-00549,10,68.11,Month-to-month,0,DSL,2021-09-19,No
+CUST-00550,12,45.15,Two year,6,No,2021-07-04,Yes
+CUST-00551,37,107.67,Month-to-month,0,DSL,2021-08-04,No
+CUST-00552,39,52.43,One year,3,Fiber optic,2021-08-16,Yes
+CUST-00553,32,112.46,Month-to-month,2,Fiber optic,2020-06-23,Yes
+CUST-00554,33,117.48,Two year,4,DSL,2023-10-07,Yes
+CUST-00555,26,64.99,One year,3,Fiber optic,2021-08-29,Yes
+CUST-00556,50,42.71,Month-to-month,1,DSL,2022-10-17,No
+CUST-00557,20,49.17,Month-to-month,3,No,2021-08-20,Yes
+CUST-00558,28,97.63,Month-to-month,3,Fiber optic,2023-04-04,Yes
+CUST-00559,18,47.33,One year,1,No,2020-10-30,Yes
+CUST-00560,25,58.06,Month-to-month,1,DSL,2021-09-22,No
+CUST-00561,24,67.86,One year,3,DSL,2021-04-17,No
+CUST-00562,39,77.51,Two year,2,Fiber optic,2021-04-27,Yes
+CUST-00563,28,119.61,Month-to-month,2,Fiber optic,2022-10-15,Yes
+CUST-00564,24,43.22,One year,0,DSL,2021-10-13,No
+CUST-00565,18,55.34,Month-to-month,2,Fiber optic,2021-01-18,Yes
+CUST-00566,67,46.29,Month-to-month,2,DSL,2021-11-02,Yes
+CUST-00567,44,56.11,One year,1,DSL,2022-05-29,Yes
+CUST-00568,45,30.08,Month-to-month,3,DSL,2021-06-22,Yes
+CUST-00569,54,55.98,Month-to-month,0,DSL,2021-02-24,No
+CUST-00570,0,108.79,Month-to-month,1,Fiber optic,2022-09-27,Yes
+CUST-00571,10,,Month-to-month,2,DSL,2023-02-20,Yes
+CUST-00572,67,57.19,One year,2,DSL,2021-07-28,No
+CUST-00573,6,114.45,Month-to-month,0,Fiber optic,2023-07-25,Yes
+CUST-00574,57,92.84,Month-to-month,2,DSL,2020-04-04,No
+CUST-00575,70,71.67,Two year,1,No,2022-04-13,No
+CUST-00576,19,97.72,Two year,2,Fiber optic,2020-08-25,No
+CUST-00577,34,32.32,One year,5,,2024-01-01,No
+CUST-00578,50,66.45,One year,2,No,2022-07-12,Yes
+CUST-00579,20,31.82,Month-to-month,3,DSL,2020-10-27,No
+CUST-00580,43,43.36,Month-to-month,1,DSL,2021-06-09,Yes
+CUST-00581,0,34.19,Month-to-month,1,No,2022-07-03,Yes
+CUST-00582,66,56.18,Month-to-month,1,Fiber optic,2022-04-15,No
+CUST-00583,12,58.16,Month-to-month,2,Fiber optic,2022-11-12,No
+CUST-00584,15,114.73,One year,0,No,2022-10-05,Yes
+CUST-00585,33,46.41,Month-to-month,3,Fiber optic,2023-11-04,No
+CUST-00586,23,67.24,Month-to-month,2,DSL,2023-02-09,Yes
+CUST-00587,12,101.14,Two year,4,Fiber optic,2023-06-03,No
+CUST-00588,5,101.56,One year,2,DSL,2022-02-26,No
+CUST-00589,38,95.03,One year,2,DSL,2020-04-29,No
+CUST-00590,1,48.78,Month-to-month,3,No,2021-04-23,Yes
+CUST-00591,10,69.5,Month-to-month,3,Fiber optic,2020-11-06,No
+CUST-00592,6,38.62,Month-to-month,1,Fiber optic,2021-10-18,Yes
+CUST-00593,6,38.84,Month-to-month,2,Fiber optic,2020-06-07,No
+CUST-00594,38,63.58,Month-to-month,1,Fiber optic,2020-09-13,Yes
+CUST-00595,50,93.86,Month-to-month,2,Fiber optic,2022-07-27,No
+CUST-00596,51,72.66,One year,1,No,2020-01-17,Yes
+CUST-00597,2,108.67,Month-to-month,3,Fiber optic,2021-12-28,Yes
+CUST-00598,29,,Month-to-month,4,DSL,2024-01-28,Yes
+CUST-00599,9,23.16,Month-to-month,1,Fiber optic,2020-07-23,Yes
+CUST-00600,5,,Two year,1,Fiber optic,2022-04-08,No
+CUST-00601,53,80.92,Month-to-month,1,DSL,2021-11-17,No
+CUST-00602,65,116.16,Month-to-month,2,No,2021-03-24,No
+CUST-00603,43,22.32,One year,1,Fiber optic,2021-05-18,No
+CUST-00604,62,73.11,Month-to-month,0,DSL,2021-09-10,No
+CUST-00605,47,40.48,Month-to-month,1,Fiber optic,2022-05-28,No
+CUST-00606,21,25.37,Month-to-month,3,DSL,2020-09-13,No
+CUST-00607,18,78.75,Two year,2,DSL,2021-10-29,Yes
+CUST-00608,13,97.26,Month-to-month,0,Fiber optic,2021-06-18,Yes
+CUST-00609,6,97.49,Month-to-month,2,DSL,2022-05-14,Yes
+CUST-00610,48,23.03,Month-to-month,1,DSL,2022-10-01,Yes
+CUST-00611,40,60.69,One year,3,No,2021-12-12,No
+CUST-00612,26,24.45,Month-to-month,0,Fiber optic,2020-04-19,No
+CUST-00613,30,44.78,Month-to-month,1,DSL,2023-10-04,No
+CUST-00614,5,39.29,One year,1,DSL,2020-06-09,Yes
+CUST-00615,15,41.52,Month-to-month,2,DSL,2023-01-26,Yes
+CUST-00616,63,53.91,Month-to-month,2,No,2022-07-10,No
+CUST-00617,37,47.74,Month-to-month,7,DSL,2021-01-09,Yes
+CUST-00618,59,116.23,Month-to-month,4,Fiber optic,2023-03-03,No
+CUST-00619,32,55.24,One year,3,Fiber optic,2023-01-27,No
+CUST-00620,62,109.42,Month-to-month,0,No,2023-04-23,No
+CUST-00621,10,38.1,Month-to-month,5,DSL,2023-12-17,Yes
+CUST-00622,12,96.37,Month-to-month,0,DSL,2020-09-17,Yes
+CUST-00623,64,26.13,Month-to-month,0,DSL,2021-03-07,No
+CUST-00624,29,66.28,One year,3,Fiber optic,2022-10-17,No
+CUST-00625,22,20.55,Month-to-month,0,Fiber optic,2022-12-10,Yes
+CUST-00626,19,101.03,Two year,2,No,2021-03-04,Yes
+CUST-00627,5,115.05,Month-to-month,3,Fiber optic,2020-04-19,Yes
+CUST-00628,36,23.51,Two year,2,No,2021-12-27,No
+CUST-00629,5,113.38,Month-to-month,1,Fiber optic,2020-01-28,No
+CUST-00630,26,97.39,Two year,1,Fiber optic,2022-08-12,No
+CUST-00631,12,55.89,Month-to-month,2,Fiber optic,2023-09-06,Yes
+CUST-00632,7,110.89,Month-to-month,1,DSL,2021-03-12,Yes
+CUST-00633,52,49.63,Month-to-month,0,Fiber optic,2023-11-11,Yes
+CUST-00634,29,60.93,One year,1,DSL,2020-05-28,No
+CUST-00635,0,29.67,Month-to-month,4,Fiber optic,2020-11-08,Yes
+CUST-00636,3,85.69,Two year,1,Fiber optic,2022-09-06,Yes
+CUST-00637,61,22.96,One year,3,DSL,2022-11-18,No
+CUST-00638,67,68.49,Month-to-month,0,No,2023-01-25,Yes
+CUST-00639,16,88.32,Month-to-month,2,DSL,2023-08-20,Yes
+CUST-00640,56,102.12,Month-to-month,3,Fiber optic,2021-04-24,No
+CUST-00641,62,34.99,Two year,1,No,2022-01-10,No
+CUST-00642,56,,Month-to-month,2,Fiber optic,2022-04-22,No
+CUST-00643,48,91.91,Month-to-month,6,Fiber optic,2020-12-27,No
+CUST-00644,17,75.96,Two year,0,Fiber optic,2023-04-11,Yes
+CUST-00645,57,,Two year,0,DSL,2022-09-30,No
+CUST-00646,9,29.13,One year,2,DSL,2020-10-11,No
+CUST-00647,62,80.05,Two year,0,No,2023-05-13,No
+CUST-00648,33,58.15,Month-to-month,1,DSL,2021-03-22,Yes
+CUST-00649,4,106.76,One year,0,Fiber optic,2023-04-26,No
+CUST-00650,16,51.31,Month-to-month,1,No,2021-12-15,Yes
+CUST-00651,71,77.66,One year,1,DSL,2022-06-23,No
+CUST-00652,62,62.66,Two year,2,DSL,2020-03-02,No
+CUST-00653,23,107.63,One year,2,DSL,2020-04-24,Yes
+CUST-00654,7,45.39,One year,2,DSL,2022-05-23,Yes
+CUST-00655,22,27.88,One year,3,No,2020-07-22,Yes
+CUST-00656,30,94.87,Month-to-month,4,Fiber optic,2022-02-24,Yes
+CUST-00657,27,61.29,Month-to-month,0,DSL,2023-11-30,Yes
+CUST-00658,47,78.91,Month-to-month,0,Fiber optic,2020-02-08,Yes
+CUST-00659,11,22.64,One year,1,Fiber optic,2020-07-27,Yes
+CUST-00660,30,115.21,Month-to-month,3,Fiber optic,2021-03-16,Yes
+CUST-00661,34,107.76,Month-to-month,0,Fiber optic,2021-08-17,Yes
+CUST-00662,54,82.39,One year,1,Fiber optic,2022-03-16,Yes
+CUST-00663,35,21.7,Two year,2,Fiber optic,2024-02-05,No
+CUST-00664,71,57.8,One year,0,DSL,2021-03-04,No
+CUST-00665,59,117.88,Month-to-month,2,,2023-02-06,No
+CUST-00666,37,88.13,Month-to-month,4,Fiber optic,2020-08-17,Yes
+CUST-00667,68,36.1,One year,1,Fiber optic,2022-12-07,No
+CUST-00668,53,66.06,Month-to-month,4,DSL,2020-04-22,No
+CUST-00669,13,116.67,One year,2,Fiber optic,2023-09-27,Yes
+CUST-00670,19,73.47,One year,2,DSL,2021-09-28,No
+CUST-00671,8,22.46,Month-to-month,1,Fiber optic,2023-05-01,Yes
+CUST-00672,69,81.98,Two year,1,Fiber optic,2020-02-16,No
+CUST-00673,1,47.12,Month-to-month,1,No,2022-08-30,Yes
+CUST-00674,29,29.88,Month-to-month,2,Fiber optic,2023-03-25,Yes
+CUST-00675,5,60.29,Two year,3,DSL,2020-04-09,Yes
+CUST-00676,40,75.85,One year,1,Fiber optic,2023-08-22,No
+CUST-00677,22,21.7,Two year,2,DSL,2024-01-20,Yes
+CUST-00678,30,75.9,Month-to-month,3,No,2024-01-24,Yes
+CUST-00679,19,71.12,One year,4,No,2021-01-03,Yes
+CUST-00680,4,99.39,Month-to-month,2,DSL,2020-01-23,Yes
+CUST-00681,20,62.35,One year,2,Fiber optic,2023-01-26,No
+CUST-00682,67,75.35,Month-to-month,2,Fiber optic,2021-06-02,Yes
+CUST-00683,60,94.2,One year,2,No,2021-04-14,No
+CUST-00684,41,109.71,One year,1,Fiber optic,2021-03-05,No
+CUST-00685,40,58.0,One year,5,DSL,2023-03-10,Yes
+CUST-00686,60,80.16,One year,1,DSL,2021-01-14,No
+CUST-00687,51,89.46,Month-to-month,3,No,2023-10-19,No
+CUST-00688,40,24.33,Two year,4,Fiber optic,2023-04-13,Yes
+CUST-00689,59,100.08,Month-to-month,6,DSL,2023-01-09,No
+CUST-00690,29,57.74,Month-to-month,2,DSL,2021-10-31,Yes
+CUST-00691,37,87.02,Two year,1,Fiber optic,2020-05-06,No
+CUST-00692,16,67.17,One year,1,Fiber optic,2021-07-25,Yes
+CUST-00693,39,90.23,Month-to-month,1,Fiber optic,2022-09-21,No
+CUST-00694,29,92.43,One year,2,DSL,2020-10-11,Yes
+CUST-00695,65,39.16,Month-to-month,2,No,2023-04-21,No
+CUST-00696,23,86.22,Month-to-month,1,Fiber optic,2023-10-17,No
+CUST-00697,0,105.13,Month-to-month,2,DSL,2022-11-08,Yes
+CUST-00698,37,43.56,One year,5,Fiber optic,2020-04-02,No
+CUST-00699,63,95.82,Month-to-month,0,,2024-01-28,Yes
+CUST-00700,26,,One year,4,Fiber optic,2023-10-12,Yes
+CUST-00701,6,115.51,One year,2,Fiber optic,2020-05-17,Yes
+CUST-00702,41,46.02,Month-to-month,1,DSL,2020-08-13,No
+CUST-00703,17,35.43,Month-to-month,1,DSL,2021-06-20,Yes
+CUST-00704,43,51.21,Month-to-month,2,No,2020-08-03,No
+CUST-00705,69,45.8,Month-to-month,1,No,2020-07-12,No
+CUST-00706,19,95.68,Month-to-month,0,DSL,2023-02-06,No
+CUST-00707,22,93.31,Two year,1,DSL,2021-05-07,No
+CUST-00708,11,86.97,One year,0,Fiber optic,2021-04-01,No
+CUST-00709,11,41.64,Month-to-month,1,Fiber optic,2023-09-26,Yes
+CUST-00710,33,106.18,One year,2,,2024-01-09,Yes
+CUST-00711,7,115.66,Month-to-month,4,No,2020-10-10,Yes
+CUST-00712,26,73.16,Month-to-month,0,Fiber optic,2021-06-23,Yes
+CUST-00713,48,84.94,Month-to-month,3,DSL,2021-04-05,Yes
+CUST-00714,71,70.07,Two year,3,Fiber optic,2022-09-20,No
+CUST-00715,54,48.36,One year,0,DSL,2021-11-20,No
+CUST-00716,21,48.61,Month-to-month,3,No,2020-11-25,Yes
+CUST-00717,2,51.34,One year,0,No,2022-11-16,Yes
+CUST-00718,8,,Two year,0,DSL,2020-06-22,Yes
+CUST-00719,10,110.19,One year,2,Fiber optic,2021-10-08,Yes
+CUST-00720,5,105.84,Month-to-month,5,DSL,2024-01-26,Yes
+CUST-00721,38,66.16,One year,2,DSL,2021-08-22,No
+CUST-00722,38,56.73,One year,1,No,2020-07-20,No
+CUST-00723,65,113.91,One year,0,DSL,2023-10-25,Yes
+CUST-00724,59,42.24,One year,2,Fiber optic,2022-03-31,No
+CUST-00725,36,75.35,Month-to-month,2,Fiber optic,2022-05-18,No
+CUST-00726,5,25.45,Month-to-month,1,DSL,2021-08-18,Yes
+CUST-00727,5,39.12,Month-to-month,1,No,2021-12-03,Yes
+CUST-00728,38,80.4,Month-to-month,1,DSL,2022-04-09,No
+CUST-00729,35,86.22,Month-to-month,2,Fiber optic,2023-05-21,Yes
+CUST-00730,49,78.1,Month-to-month,0,DSL,2023-07-02,No
+CUST-00731,9,106.96,Month-to-month,2,Fiber optic,2020-03-05,Yes
+CUST-00732,4,119.34,Month-to-month,3,Fiber optic,2020-05-06,Yes
+CUST-00733,49,96.39,One year,2,Fiber optic,2023-08-13,No
+CUST-00734,24,66.51,Month-to-month,3,Fiber optic,2020-11-13,Yes
+CUST-00735,2,103.39,Month-to-month,0,Fiber optic,2020-01-12,No
+CUST-00736,3,32.04,Two year,3,Fiber optic,2020-10-27,Yes
+CUST-00737,11,88.33,One year,3,DSL,2022-08-18,Yes
+CUST-00738,13,71.83,Month-to-month,0,DSL,2023-12-09,No
+CUST-00739,26,37.81,Two year,4,No,2023-11-25,No
+CUST-00740,70,117.29,Month-to-month,1,No,2021-07-19,Yes
+CUST-00741,47,53.84,Two year,3,,2023-03-19,No
+CUST-00742,21,81.54,One year,1,No,2022-04-04,No
+CUST-00743,20,107.86,Month-to-month,2,No,2023-11-20,Yes
+CUST-00744,42,70.67,Month-to-month,2,Fiber optic,2020-06-01,Yes
+CUST-00745,57,31.51,Two year,3,DSL,2020-05-02,No
+CUST-00746,17,101.87,One year,4,DSL,2021-07-13,Yes
+CUST-00747,55,55.32,Month-to-month,2,Fiber optic,2022-03-30,Yes
+CUST-00748,68,118.31,Month-to-month,6,DSL,2023-09-23,Yes
+CUST-00749,11,108.38,Month-to-month,2,No,2022-07-21,Yes
+CUST-00750,19,105.34,Month-to-month,1,Fiber optic,2022-05-29,Yes
+CUST-00751,11,55.63,Month-to-month,0,Fiber optic,2020-07-03,No
+CUST-00752,25,95.71,One year,2,,2021-04-28,No
+CUST-00753,45,118.63,One year,1,No,2021-10-18,No
+CUST-00754,6,72.63,Month-to-month,3,No,2020-05-28,Yes
+CUST-00755,38,67.07,Month-to-month,3,DSL,2022-09-01,No
+CUST-00756,51,21.47,One year,4,Fiber optic,2023-12-10,No
+CUST-00757,16,90.02,Month-to-month,2,Fiber optic,2023-08-11,Yes
+CUST-00758,23,105.85,Month-to-month,2,DSL,2022-05-16,Yes
+CUST-00759,3,44.75,Month-to-month,1,Fiber optic,2023-10-30,Yes
+CUST-00760,46,51.5,Month-to-month,2,Fiber optic,2022-05-03,Yes
+CUST-00761,29,70.07,Two year,3,Fiber optic,2021-11-21,No
+CUST-00762,2,27.21,Month-to-month,2,Fiber optic,2020-06-23,Yes
+CUST-00763,5,28.96,Two year,2,DSL,2021-07-30,No
+CUST-00764,71,62.11,One year,1,DSL,2022-02-22,No
+CUST-00765,15,46.12,One year,1,,2020-09-02,Yes
+CUST-00766,35,60.6,Two year,5,DSL,2022-05-06,No
+CUST-00767,52,65.44,Month-to-month,0,Fiber optic,2021-09-15,No
+CUST-00768,7,117.63,Month-to-month,1,DSL,2020-11-10,Yes
+CUST-00769,51,114.43,Month-to-month,1,Fiber optic,2020-01-01,No
+CUST-00770,51,33.97,Month-to-month,2,DSL,2022-05-24,Yes
+CUST-00771,29,108.26,One year,2,Fiber optic,2022-07-09,No
+CUST-00772,55,28.02,One year,0,Fiber optic,2023-05-23,No
+CUST-00773,11,70.76,Month-to-month,2,DSL,2022-09-12,Yes
+CUST-00774,67,36.39,Month-to-month,2,No,2022-07-26,Yes
+CUST-00775,55,56.59,Two year,3,DSL,2023-06-13,No
+CUST-00776,68,94.33,Month-to-month,1,Fiber optic,2022-12-31,No
+CUST-00777,57,62.45,Two year,1,No,2022-02-08,Yes
+CUST-00778,11,100.7,Month-to-month,2,Fiber optic,2021-10-18,Yes
+CUST-00779,3,91.88,Month-to-month,3,Fiber optic,2020-01-24,Yes
+CUST-00780,37,114.28,One year,0,Fiber optic,2023-02-23,No
+CUST-00781,7,73.42,One year,1,Fiber optic,2023-03-10,No
+CUST-00782,29,100.21,Month-to-month,1,Fiber optic,2021-07-19,Yes
+CUST-00783,11,52.29,One year,2,DSL,2023-02-03,No
+CUST-00784,11,54.57,One year,3,No,2023-10-29,Yes
+CUST-00785,16,60.05,Two year,3,Fiber optic,2021-08-17,Yes
+CUST-00786,60,61.09,Month-to-month,1,DSL,2021-11-07,Yes
+CUST-00787,63,30.33,One year,4,Fiber optic,2020-07-31,No
+CUST-00788,59,71.91,Month-to-month,1,DSL,2022-04-15,No
+CUST-00789,1,29.68,Two year,2,No,2020-07-02,Yes
+CUST-00790,18,108.98,Month-to-month,3,DSL,2023-03-15,Yes
+CUST-00791,53,26.18,Month-to-month,2,Fiber optic,2021-01-17,No
+CUST-00792,28,64.97,Two year,3,DSL,2021-01-06,No
+CUST-00793,64,48.47,Month-to-month,3,Fiber optic,2022-05-04,No
+CUST-00794,8,35.49,Month-to-month,3,Fiber optic,2023-05-19,Yes
+CUST-00795,11,98.38,Two year,1,Fiber optic,2020-10-18,No
+CUST-00796,51,91.49,Month-to-month,5,Fiber optic,2022-09-23,Yes
+CUST-00797,55,34.59,Month-to-month,2,No,2022-11-24,Yes
+CUST-00798,15,83.28,One year,2,Fiber optic,2020-12-16,No
+CUST-00799,3,99.26,Month-to-month,1,Fiber optic,2022-12-13,Yes
+CUST-00800,28,97.33,Month-to-month,0,No,2020-12-19,Yes
+CUST-00801,58,29.23,Month-to-month,2,DSL,2020-04-29,Yes
+CUST-00802,65,88.55,Month-to-month,1,DSL,2023-07-31,Yes
+CUST-00803,11,91.6,Two year,1,No,2022-12-29,No
+CUST-00804,25,106.22,Two year,5,DSL,2020-12-09,Yes
+CUST-00805,11,70.8,Month-to-month,1,Fiber optic,2021-04-12,No
+CUST-00806,34,66.11,One year,2,Fiber optic,2021-09-25,Yes
+CUST-00807,1,116.51,One year,3,Fiber optic,2020-09-26,Yes
+CUST-00808,16,99.65,One year,0,Fiber optic,2020-04-29,No
+CUST-00809,1,75.87,Month-to-month,1,Fiber optic,2023-12-05,Yes
+CUST-00810,16,53.06,Month-to-month,4,Fiber optic,2023-10-07,Yes
+CUST-00811,33,104.52,One year,3,Fiber optic,2021-10-17,Yes
+CUST-00812,33,65.54,Month-to-month,4,DSL,2021-04-10,Yes
+CUST-00813,44,29.27,Month-to-month,0,DSL,2020-12-04,No
+CUST-00814,40,65.49,Month-to-month,2,Fiber optic,2020-01-17,No
+CUST-00815,32,107.2,Two year,1,Fiber optic,2020-08-05,Yes
+CUST-00816,23,64.83,Two year,2,DSL,2023-07-17,No
+CUST-00817,68,21.43,Two year,1,DSL,2022-01-20,No
+CUST-00818,31,81.15,Month-to-month,3,DSL,2023-08-20,No
+CUST-00819,22,119.58,Month-to-month,1,Fiber optic,2023-03-09,Yes
+CUST-00820,64,101.72,Month-to-month,0,Fiber optic,2021-02-06,Yes
+CUST-00821,31,81.72,Two year,4,DSL,2023-10-12,Yes
+CUST-00822,15,111.44,One year,0,DSL,2023-05-26,Yes
+CUST-00823,51,101.36,Two year,1,DSL,2020-01-06,No
+CUST-00824,12,69.86,Month-to-month,3,No,2023-04-19,Yes
+CUST-00825,45,79.12,Month-to-month,4,Fiber optic,2023-01-17,Yes
+CUST-00826,10,93.13,One year,1,No,2020-04-11,No
+CUST-00827,70,104.64,Two year,1,DSL,2024-01-01,No
+CUST-00828,21,25.82,Two year,3,DSL,2022-07-21,No
+CUST-00829,67,97.48,Month-to-month,4,DSL,2021-05-30,No
+CUST-00830,64,64.75,One year,2,Fiber optic,2021-10-04,No
+CUST-00831,1,86.08,Month-to-month,3,Fiber optic,2020-08-30,Yes
+CUST-00832,50,96.46,Month-to-month,3,DSL,2022-03-08,Yes
+CUST-00833,57,73.95,Month-to-month,2,Fiber optic,2020-09-03,Yes
+CUST-00834,22,35.85,Two year,1,DSL,2021-07-07,No
+CUST-00835,15,60.95,Month-to-month,2,DSL,2020-04-04,No
+CUST-00836,15,27.69,One year,0,Fiber optic,2022-07-29,No
+CUST-00837,28,88.93,Month-to-month,1,DSL,2023-01-24,No
+CUST-00838,71,115.37,Two year,0,DSL,2022-06-13,No
+CUST-00839,27,99.53,Month-to-month,4,Fiber optic,2020-03-26,No
+CUST-00840,57,58.98,Month-to-month,2,DSL,2024-02-08,No
+CUST-00841,58,78.43,Month-to-month,2,DSL,2022-05-02,No
+CUST-00842,13,50.42,Month-to-month,2,DSL,2021-05-11,Yes
+CUST-00843,18,74.1,Month-to-month,1,No,2023-09-09,No
+CUST-00844,20,50.07,Month-to-month,1,No,2022-02-07,No
+CUST-00845,71,93.83,Two year,0,No,2022-01-18,No
+CUST-00846,55,45.93,Two year,2,,2020-10-30,Yes
+CUST-00847,44,116.4,Month-to-month,3,Fiber optic,2023-07-26,Yes
+CUST-00848,44,86.19,Month-to-month,1,Fiber optic,2023-05-09,Yes
+CUST-00849,15,26.88,One year,2,DSL,2020-03-14,No
+CUST-00850,29,21.08,Month-to-month,0,Fiber optic,2023-01-31,Yes
+CUST-00851,4,119.7,Month-to-month,3,Fiber optic,2021-05-16,Yes
+CUST-00852,28,42.05,One year,3,DSL,2020-08-08,Yes
+CUST-00853,65,51.26,Month-to-month,1,Fiber optic,2023-02-19,Yes
+CUST-00854,49,40.84,Month-to-month,2,No,2020-05-15,No
+CUST-00855,49,112.81,Month-to-month,1,DSL,2023-10-10,No
+CUST-00856,57,85.2,Month-to-month,2,DSL,2020-06-21,Yes
+CUST-00857,41,70.44,Month-to-month,2,Fiber optic,2021-09-04,No
+CUST-00858,66,75.77,Month-to-month,2,No,2022-05-25,No
+CUST-00859,47,,Two year,3,Fiber optic,2022-10-18,No
+CUST-00860,17,81.42,One year,4,,2022-08-31,Yes
+CUST-00861,20,61.96,Two year,3,Fiber optic,2021-12-31,No
+CUST-00862,38,39.92,One year,0,No,2020-07-05,No
+CUST-00863,64,85.66,Month-to-month,0,Fiber optic,2021-10-18,No
+CUST-00864,6,57.38,Month-to-month,0,Fiber optic,2023-10-27,Yes
+CUST-00865,22,98.51,Month-to-month,4,Fiber optic,2020-09-18,Yes
+CUST-00866,34,61.54,Month-to-month,4,Fiber optic,2020-10-29,No
+CUST-00867,40,70.83,One year,2,DSL,2023-06-15,No
+CUST-00868,38,98.75,Month-to-month,1,DSL,2022-10-18,No
+CUST-00869,21,64.79,Month-to-month,1,Fiber optic,2023-02-07,No
+CUST-00870,34,,Two year,1,Fiber optic,2020-03-11,No
+CUST-00871,32,99.3,Month-to-month,2,DSL,2021-11-13,No
+CUST-00872,42,102.64,Month-to-month,1,DSL,2021-03-04,Yes
+CUST-00873,44,115.39,Month-to-month,2,DSL,2021-12-18,No
+CUST-00874,41,58.89,Month-to-month,2,Fiber optic,2023-10-01,Yes
+CUST-00875,27,78.01,One year,0,Fiber optic,2021-02-10,No
+CUST-00876,48,89.36,Month-to-month,2,Fiber optic,2020-07-06,No
+CUST-00877,10,87.35,Month-to-month,2,Fiber optic,2021-07-21,Yes
+CUST-00878,68,115.29,Month-to-month,1,Fiber optic,2020-06-01,Yes
+CUST-00879,17,48.83,Two year,0,DSL,2023-02-23,No
+CUST-00880,3,49.14,Month-to-month,1,No,2022-02-11,Yes
+CUST-00881,29,111.8,Month-to-month,0,No,2020-01-17,Yes
+CUST-00882,30,99.93,Month-to-month,1,Fiber optic,2021-03-20,No
+CUST-00883,66,40.34,Month-to-month,3,Fiber optic,2022-12-31,Yes
+CUST-00884,60,77.0,One year,2,Fiber optic,2022-09-13,Yes
+CUST-00885,7,94.58,Month-to-month,4,DSL,2021-04-18,Yes
+CUST-00886,51,,One year,2,DSL,2022-01-28,No
+CUST-00887,64,63.44,Month-to-month,2,No,2023-04-28,No
+CUST-00888,17,77.54,Month-to-month,5,Fiber optic,2022-06-13,Yes
+CUST-00889,40,66.71,One year,3,No,2021-02-13,Yes
+CUST-00890,21,95.3,Month-to-month,1,Fiber optic,2021-08-25,Yes
+CUST-00891,26,20.59,One year,2,Fiber optic,2020-05-08,Yes
+CUST-00892,15,63.46,Month-to-month,2,DSL,2021-07-14,Yes
+CUST-00893,17,53.76,Month-to-month,1,No,2022-11-28,Yes
+CUST-00894,10,80.92,Two year,1,Fiber optic,2022-01-05,Yes
+CUST-00895,17,97.6,One year,2,DSL,2023-12-17,Yes
+CUST-00896,3,27.61,Month-to-month,1,No,2022-02-09,Yes
+CUST-00897,29,35.81,One year,4,Fiber optic,2020-09-30,Yes
+CUST-00898,67,86.51,Month-to-month,3,Fiber optic,2023-07-08,Yes
+CUST-00899,71,93.84,Two year,2,No,2022-03-31,No
+CUST-00900,4,78.82,Month-to-month,4,DSL,2022-09-20,No
+CUST-00901,61,118.28,One year,3,DSL,2021-03-13,No
+CUST-00902,6,69.95,Month-to-month,5,No,2021-04-11,Yes
+CUST-00903,32,33.63,Two year,1,Fiber optic,2022-08-29,No
+CUST-00904,37,88.63,Month-to-month,1,Fiber optic,2021-05-30,Yes
+CUST-00905,27,80.21,One year,7,No,2021-06-03,No
+CUST-00906,51,79.04,Month-to-month,1,Fiber optic,2023-02-24,No
+CUST-00907,59,74.59,Month-to-month,2,Fiber optic,2024-01-23,Yes
+CUST-00908,8,,One year,4,No,2020-10-29,No
+CUST-00909,56,32.92,One year,3,DSL,2022-08-16,No
+CUST-00910,29,27.32,One year,2,Fiber optic,2021-09-04,No
+CUST-00911,28,35.41,One year,1,,2020-10-17,Yes
+CUST-00912,34,44.5,Two year,4,Fiber optic,2023-10-31,No
+CUST-00913,58,79.29,Month-to-month,2,Fiber optic,2023-08-23,No
+CUST-00914,16,81.24,Month-to-month,2,DSL,2022-01-27,Yes
+CUST-00915,59,43.26,Month-to-month,1,Fiber optic,2021-11-27,Yes
+CUST-00916,7,68.92,One year,2,No,2023-08-24,Yes
+CUST-00917,12,,Two year,4,DSL,2023-03-11,No
+CUST-00918,32,65.31,One year,3,DSL,2021-12-17,Yes
+CUST-00919,40,100.35,Two year,2,DSL,2021-07-13,No
+CUST-00920,0,67.17,Month-to-month,2,Fiber optic,2023-03-25,Yes
+CUST-00921,37,95.84,One year,2,DSL,2022-02-15,Yes
+CUST-00922,47,36.65,Month-to-month,0,No,2023-04-19,No
+CUST-00923,61,73.2,Month-to-month,2,No,2024-01-25,No
+CUST-00924,50,102.41,One year,2,No,2021-06-27,No
+CUST-00925,68,37.77,Month-to-month,1,Fiber optic,2023-03-12,No
+CUST-00926,57,66.49,Month-to-month,2,DSL,2022-03-11,No
+CUST-00927,4,,Month-to-month,0,Fiber optic,2022-08-07,Yes
+CUST-00928,36,38.48,One year,1,DSL,2021-05-26,Yes
+CUST-00929,37,95.68,Month-to-month,4,DSL,2021-05-21,Yes
+CUST-00930,35,27.9,Month-to-month,3,DSL,2022-07-22,Yes
+CUST-00931,48,114.64,Two year,4,DSL,2022-05-08,Yes
+CUST-00932,0,66.82,Month-to-month,2,Fiber optic,2021-10-26,Yes
+CUST-00933,49,53.61,One year,1,Fiber optic,2021-12-25,No
+CUST-00934,57,31.68,Two year,0,Fiber optic,2020-07-02,No
+CUST-00935,9,63.26,Two year,5,Fiber optic,2020-09-30,No
+CUST-00936,50,85.98,Month-to-month,2,DSL,2023-02-21,No
+CUST-00937,48,29.45,Month-to-month,1,Fiber optic,2022-08-12,Yes
+CUST-00938,12,50.63,Month-to-month,2,Fiber optic,2023-05-27,Yes
+CUST-00939,70,103.6,Month-to-month,2,DSL,2022-08-30,No
+CUST-00940,36,84.62,Month-to-month,1,No,2020-10-28,No
+CUST-00941,36,40.64,Month-to-month,3,Fiber optic,2023-02-28,No
+CUST-00942,30,36.09,Month-to-month,4,Fiber optic,2023-05-20,Yes
+CUST-00943,19,110.45,One year,2,DSL,2023-12-05,No
+CUST-00944,38,48.7,Month-to-month,5,Fiber optic,2020-02-07,Yes
+CUST-00945,44,37.95,Month-to-month,1,Fiber optic,2023-12-01,Yes
+CUST-00946,35,120.0,One year,1,Fiber optic,2023-05-05,Yes
+CUST-00947,14,50.92,One year,0,Fiber optic,2021-01-08,Yes
+CUST-00948,29,32.47,One year,3,No,2023-05-27,No
+CUST-00949,51,66.18,Two year,1,Fiber optic,2023-08-15,No
+CUST-00950,60,63.43,Month-to-month,2,No,2020-05-21,No
+CUST-00951,67,112.68,Month-to-month,3,DSL,2023-09-10,No
+CUST-00952,29,33.42,Month-to-month,4,Fiber optic,2022-05-04,No
+CUST-00953,27,29.11,Month-to-month,4,Fiber optic,2023-12-31,Yes
+CUST-00954,3,29.3,One year,2,Fiber optic,2021-07-02,Yes
+CUST-00955,33,110.43,Month-to-month,2,DSL,2023-09-17,No
+CUST-00956,51,64.94,Two year,0,DSL,2024-01-20,No
+CUST-00957,27,35.06,Month-to-month,1,DSL,2022-10-12,Yes
+CUST-00958,56,79.38,Month-to-month,4,DSL,2022-12-03,Yes
+CUST-00959,21,73.76,One year,3,Fiber optic,2023-01-31,Yes
+CUST-00960,39,39.84,Month-to-month,1,No,2023-10-16,No
+CUST-00961,29,80.3,One year,3,Fiber optic,2023-02-21,No
+CUST-00962,29,54.02,Month-to-month,2,Fiber optic,2022-01-02,Yes
+CUST-00963,61,43.84,Two year,2,DSL,2023-05-24,No
+CUST-00964,58,71.04,Month-to-month,1,,2020-09-27,No
+CUST-00965,24,49.16,Month-to-month,1,DSL,2020-09-07,Yes
+CUST-00966,16,42.21,Month-to-month,2,Fiber optic,2023-09-05,Yes
+CUST-00967,64,107.97,Month-to-month,2,DSL,2020-06-08,Yes
+CUST-00968,13,35.58,Month-to-month,3,Fiber optic,2021-12-03,Yes
+CUST-00969,1,48.06,Two year,3,DSL,2023-05-23,Yes
+CUST-00970,2,58.61,One year,2,Fiber optic,2020-12-28,Yes
+CUST-00971,66,47.36,One year,3,DSL,2021-10-19,No
+CUST-00972,19,41.07,One year,3,Fiber optic,2023-06-22,No
+CUST-00973,30,97.11,Month-to-month,4,Fiber optic,2020-04-20,No
+CUST-00974,39,52.9,Month-to-month,1,No,2021-12-20,Yes
+CUST-00975,49,31.25,Month-to-month,1,Fiber optic,2020-11-02,Yes
+CUST-00976,26,74.09,Month-to-month,0,No,2022-03-15,No
+CUST-00977,12,32.55,Month-to-month,0,No,2023-09-19,Yes
+CUST-00978,64,55.75,Month-to-month,3,DSL,2022-08-19,No
+CUST-00979,1,108.18,Month-to-month,2,Fiber optic,2020-09-21,No
+CUST-00980,36,56.92,Month-to-month,3,DSL,2021-03-21,Yes
+CUST-00981,10,83.25,Month-to-month,7,DSL,2023-07-02,Yes
+CUST-00982,32,71.46,One year,0,Fiber optic,2021-06-09,No
+CUST-00983,28,33.77,Month-to-month,0,No,2021-12-21,Yes
+CUST-00984,58,84.91,Two year,5,DSL,2021-06-13,No
+CUST-00985,66,105.6,One year,0,,2022-04-06,No
+CUST-00986,65,29.32,Two year,3,No,2022-09-29,No
+CUST-00987,47,95.37,One year,1,No,2020-10-12,No
+CUST-00988,36,89.02,One year,1,DSL,2022-11-28,Yes
+CUST-00989,71,106.67,Month-to-month,3,DSL,2022-06-29,No
+CUST-00990,53,30.41,Month-to-month,3,,2023-12-26,No
+CUST-00991,70,,One year,1,Fiber optic,2023-10-13,No
+CUST-00992,9,89.43,One year,3,DSL,2023-12-18,Yes
+CUST-00993,15,22.2,Month-to-month,4,DSL,2022-10-11,Yes
+CUST-00994,18,93.41,Month-to-month,3,Fiber optic,2021-01-28,Yes
+CUST-00995,29,105.8,Month-to-month,2,Fiber optic,2023-09-05,No
+CUST-00996,53,65.33,Month-to-month,1,No,2022-10-10,Yes
+CUST-00997,60,63.43,Month-to-month,0,DSL,2022-09-04,No
+CUST-00998,42,47.85,Two year,4,DSL,2020-08-13,No
+CUST-00999,2,20.51,One year,2,Fiber optic,2022-07-13,Yes
+CUST-01000,29,38.63,Month-to-month,3,DSL,2023-10-18,No
+CUST-01001,17,117.99,Two year,1,No,2021-12-20,Yes
+CUST-01002,35,106.73,Month-to-month,1,No,2022-12-13,No
+CUST-01003,19,46.65,Month-to-month,1,Fiber optic,2022-02-08,Yes
+CUST-01004,16,116.37,Month-to-month,1,No,2022-02-28,Yes
+CUST-01005,23,56.77,Two year,1,Fiber optic,2021-02-28,Yes
+CUST-01006,12,49.76,One year,4,DSL,2020-08-17,No
+CUST-01007,56,35.28,Month-to-month,1,Fiber optic,2023-01-14,No
+CUST-01008,66,110.16,Two year,1,Fiber optic,2023-04-11,No
+CUST-01009,20,118.7,Month-to-month,1,Fiber optic,2022-09-14,No
+CUST-01010,3,52.74,Month-to-month,1,DSL,2022-01-29,Yes
+CUST-01011,44,90.34,One year,1,Fiber optic,2020-04-02,Yes
+CUST-01012,38,53.53,Month-to-month,0,Fiber optic,2022-05-14,Yes
+CUST-01013,42,30.5,Month-to-month,1,Fiber optic,2021-07-01,No
+CUST-01014,37,59.27,Month-to-month,2,DSL,2020-09-27,Yes
+CUST-01015,40,75.16,Month-to-month,3,DSL,2023-05-17,No
+CUST-01016,27,32.3,Month-to-month,1,DSL,2021-11-13,No
+CUST-01017,4,101.83,Month-to-month,2,DSL,2023-04-08,Yes
+CUST-01018,51,69.74,Month-to-month,2,DSL,2023-06-23,Yes
+CUST-01019,22,43.44,Month-to-month,5,Fiber optic,2020-05-23,Yes
+CUST-01020,37,79.28,Two year,5,Fiber optic,2020-03-25,Yes
+CUST-01021,35,99.33,Month-to-month,1,No,2021-06-23,Yes
+CUST-01022,30,52.76,Month-to-month,2,Fiber optic,2021-07-20,No
+CUST-01023,7,90.15,One year,3,Fiber optic,2022-08-02,Yes
+CUST-01024,15,,Two year,1,DSL,2021-10-27,Yes
+CUST-01025,10,116.41,Month-to-month,1,DSL,2021-08-15,Yes
+CUST-01026,19,97.09,One year,2,No,2024-01-12,Yes
+CUST-01027,56,55.64,Month-to-month,1,Fiber optic,2021-05-27,Yes
+CUST-01028,18,21.77,Month-to-month,2,Fiber optic,2023-05-14,No
+CUST-01029,71,85.75,Month-to-month,1,Fiber optic,2020-12-21,No
+CUST-01030,60,39.79,Month-to-month,3,Fiber optic,2021-01-25,No
+CUST-01031,24,32.19,Two year,3,No,2020-07-03,Yes
+CUST-01032,32,113.18,One year,2,Fiber optic,2022-01-13,Yes
+CUST-01033,39,,Month-to-month,3,Fiber optic,2021-01-18,No
+CUST-01034,16,46.99,Month-to-month,2,Fiber optic,2020-02-02,No
+CUST-01035,52,50.18,Month-to-month,1,,2023-06-19,No
+CUST-01036,46,36.5,Month-to-month,2,DSL,2020-09-13,Yes
+CUST-01037,23,65.77,Month-to-month,0,No,2021-07-06,Yes
+CUST-01038,15,106.58,Two year,2,Fiber optic,2023-04-23,Yes
+CUST-01039,44,90.15,Month-to-month,2,Fiber optic,2020-08-16,No
+CUST-01040,55,104.63,One year,1,No,2021-11-28,No
+CUST-01041,27,42.85,Month-to-month,1,Fiber optic,2023-05-14,Yes
+CUST-01042,45,93.05,Month-to-month,1,DSL,2022-02-10,No
+CUST-01043,27,111.85,Month-to-month,2,Fiber optic,2021-12-14,Yes
+CUST-01044,48,,One year,2,Fiber optic,2022-12-20,No
+CUST-01045,5,89.07,One year,0,Fiber optic,2023-11-21,No
+CUST-01046,28,60.07,Two year,0,No,2023-06-24,No
+CUST-01047,65,49.02,Month-to-month,1,Fiber optic,2021-08-11,Yes
+CUST-01048,68,116.96,Month-to-month,6,DSL,2022-11-24,No
+CUST-01049,33,54.86,Month-to-month,3,Fiber optic,2020-08-19,Yes
+CUST-01050,48,30.78,One year,0,DSL,2022-08-31,Yes
+CUST-01051,69,58.86,Two year,2,No,2023-07-03,No
+CUST-01052,65,64.77,Month-to-month,1,DSL,2020-11-16,No
+CUST-01053,71,95.22,Two year,1,DSL,2021-09-13,No
+CUST-01054,1,114.99,One year,2,DSL,2021-02-13,Yes
+CUST-01055,1,101.71,Month-to-month,1,Fiber optic,2021-04-19,Yes
+CUST-01056,71,113.09,Month-to-month,0,DSL,2023-04-18,Yes
+CUST-01057,25,67.51,One year,1,No,2021-05-17,No
+CUST-01058,50,91.93,One year,2,Fiber optic,2023-02-19,Yes
+CUST-01059,27,50.9,One year,4,No,2020-01-14,Yes
+CUST-01060,43,26.96,Month-to-month,0,DSL,2023-12-01,Yes
+CUST-01061,19,56.55,Month-to-month,2,Fiber optic,2022-10-15,Yes
+CUST-01062,45,89.79,Month-to-month,5,Fiber optic,2023-10-11,No
+CUST-01063,43,47.46,One year,2,Fiber optic,2023-01-07,Yes
+CUST-01064,67,106.14,Month-to-month,3,Fiber optic,2021-04-09,No
+CUST-01065,8,99.08,One year,2,No,2023-02-21,No
+CUST-01066,46,39.4,One year,0,Fiber optic,2020-05-25,No
+CUST-01067,64,53.08,One year,0,Fiber optic,2022-02-11,No
+CUST-01068,20,102.53,Month-to-month,1,No,2021-01-15,No
+CUST-01069,5,44.39,Month-to-month,1,Fiber optic,2020-02-22,No
+CUST-01070,24,,Month-to-month,3,DSL,2021-02-04,Yes
+CUST-01071,2,54.31,Month-to-month,1,Fiber optic,2022-03-13,Yes
+CUST-01072,71,100.1,One year,4,DSL,2021-01-15,No
+CUST-01073,28,23.7,Two year,2,DSL,2020-11-29,Yes
+CUST-01074,65,27.38,Two year,1,DSL,2021-06-04,Yes
+CUST-01075,14,77.85,Two year,2,Fiber optic,2020-11-11,Yes
+CUST-01076,21,59.71,Two year,5,Fiber optic,2020-07-11,Yes
+CUST-01077,69,83.29,Month-to-month,3,DSL,2023-10-03,No
+CUST-01078,33,46.65,Two year,0,No,2020-03-14,Yes
+CUST-01079,2,110.96,One year,3,DSL,2021-12-06,Yes
+CUST-01080,27,,Month-to-month,1,DSL,2022-09-26,No
+CUST-01081,19,26.77,Two year,0,No,2020-08-17,No
+CUST-01082,15,98.39,One year,4,Fiber optic,2021-10-26,Yes
+CUST-01083,71,116.96,Two year,2,DSL,2021-04-30,No
+CUST-01084,29,114.24,One year,1,Fiber optic,2021-06-21,No
+CUST-01085,35,93.55,Month-to-month,0,No,2023-05-05,No
+CUST-01086,48,32.36,One year,5,No,2020-01-14,Yes
+CUST-01087,49,77.61,One year,0,DSL,2022-06-13,No
+CUST-01088,56,48.42,Month-to-month,2,No,2020-11-29,Yes
+CUST-01089,63,117.02,Two year,1,No,2023-09-28,No
+CUST-01090,58,91.75,Month-to-month,4,,2020-05-30,No
+CUST-01091,5,81.08,Month-to-month,2,DSL,2021-11-11,Yes
+CUST-01092,51,89.51,One year,1,Fiber optic,2022-09-26,No
+CUST-01093,61,63.8,Month-to-month,4,Fiber optic,2020-10-18,No
+CUST-01094,17,57.27,One year,0,,2021-06-08,No
+CUST-01095,45,113.58,Two year,1,DSL,2021-02-04,No
+CUST-01096,62,53.19,Month-to-month,2,DSL,2021-04-16,No
+CUST-01097,22,24.14,One year,2,DSL,2021-03-27,Yes
+CUST-01098,9,60.08,Two year,0,No,2021-02-27,Yes
+CUST-01099,5,99.03,Month-to-month,3,Fiber optic,2021-01-29,Yes
+CUST-01100,61,84.85,Month-to-month,3,No,2023-07-21,Yes
+CUST-01101,42,116.22,Month-to-month,2,DSL,2023-09-29,Yes
+CUST-01102,16,30.62,Month-to-month,3,Fiber optic,2023-07-27,No
+CUST-01103,59,111.15,Month-to-month,5,Fiber optic,2021-04-23,No
+CUST-01104,17,56.88,Month-to-month,1,No,2021-10-25,Yes
+CUST-01105,68,67.4,Month-to-month,1,Fiber optic,2022-10-31,No
+CUST-01106,60,62.85,Two year,1,DSL,2021-06-16,No
+CUST-01107,25,31.65,Two year,1,Fiber optic,2020-01-10,No
+CUST-01108,14,44.78,One year,4,Fiber optic,2023-07-09,No
+CUST-01109,61,94.23,Month-to-month,4,Fiber optic,2022-01-03,Yes
+CUST-01110,53,22.3,Two year,1,No,2020-04-01,No
+CUST-01111,29,33.39,Month-to-month,2,Fiber optic,2022-01-25,Yes
+CUST-01112,70,22.52,Month-to-month,0,Fiber optic,2020-11-23,Yes
+CUST-01113,28,105.74,Month-to-month,1,Fiber optic,2020-04-16,Yes
+CUST-01114,5,81.73,Two year,3,Fiber optic,2021-10-02,No
+CUST-01115,55,36.99,Month-to-month,1,No,2022-10-08,No
+CUST-01116,50,96.88,Month-to-month,0,DSL,2023-02-26,No
+CUST-01117,53,116.68,Month-to-month,1,No,2021-05-25,No
+CUST-01118,10,113.46,Two year,3,Fiber optic,2020-05-18,Yes
+CUST-01119,43,112.15,Month-to-month,2,Fiber optic,2020-01-17,Yes
+CUST-01120,59,20.78,One year,0,No,2020-03-24,No
+CUST-01121,30,78.9,Month-to-month,1,Fiber optic,2021-11-19,Yes
+CUST-01122,59,45.66,Two year,0,DSL,2023-05-15,No
+CUST-01123,14,76.46,One year,0,No,2023-08-21,Yes
+CUST-01124,48,51.8,Month-to-month,3,DSL,2023-08-15,Yes
+CUST-01125,56,35.37,Two year,2,DSL,2020-08-20,No
+CUST-01126,65,64.45,Month-to-month,0,Fiber optic,2023-07-06,Yes
+CUST-01127,7,69.51,Month-to-month,0,Fiber optic,2020-10-30,Yes
+CUST-01128,69,118.98,Month-to-month,2,DSL,2022-06-15,No
+CUST-01129,15,,One year,1,Fiber optic,2023-09-27,Yes
+CUST-01130,52,50.12,One year,0,DSL,2021-09-25,No
+CUST-01131,32,,Month-to-month,1,No,2023-01-17,No
+CUST-01132,34,85.97,Month-to-month,1,No,2020-06-22,Yes
+CUST-01133,29,102.67,Month-to-month,1,Fiber optic,2021-01-17,No
+CUST-01134,51,86.03,Month-to-month,4,,2020-12-22,Yes
+CUST-01135,53,95.95,Month-to-month,2,Fiber optic,2022-12-23,Yes
+CUST-01136,4,69.29,Month-to-month,1,DSL,2020-10-27,Yes
+CUST-01137,64,40.49,One year,3,Fiber optic,2023-08-14,No
+CUST-01138,26,101.0,One year,1,DSL,2022-11-27,Yes
+CUST-01139,5,76.78,Two year,5,,2022-09-16,Yes
+CUST-01140,17,33.95,One year,1,No,2020-04-03,Yes
+CUST-01141,68,100.49,Month-to-month,0,Fiber optic,2020-12-02,Yes
+CUST-01142,56,115.86,One year,2,DSL,2022-09-13,No
+CUST-01143,32,54.62,Month-to-month,2,DSL,2023-10-30,Yes
+CUST-01144,31,49.35,Month-to-month,1,Fiber optic,2022-06-20,Yes
+CUST-01145,48,28.18,Two year,0,DSL,2023-12-22,No
+CUST-01146,32,86.45,One year,1,No,2021-04-21,No
+CUST-01147,14,115.9,Month-to-month,1,No,2022-01-25,Yes
+CUST-01148,61,33.6,Month-to-month,1,Fiber optic,2022-03-29,Yes
+CUST-01149,32,68.52,Month-to-month,0,DSL,2020-06-04,Yes
+CUST-01150,56,29.82,One year,4,No,2021-10-25,No
+CUST-01151,28,23.41,Month-to-month,4,Fiber optic,2021-12-11,Yes
+CUST-01152,43,,Month-to-month,4,No,2023-05-29,Yes
+CUST-01153,50,106.77,Month-to-month,3,,2020-01-09,Yes
+CUST-01154,46,53.76,Month-to-month,3,No,2020-07-23,No
+CUST-01155,37,107.58,One year,2,Fiber optic,2024-02-01,No
+CUST-01156,2,31.71,One year,1,Fiber optic,2021-07-03,No
+CUST-01157,17,43.8,Month-to-month,2,Fiber optic,2020-12-19,Yes
+CUST-01158,15,110.16,Month-to-month,2,DSL,2023-03-29,Yes
+CUST-01159,67,70.85,Month-to-month,2,Fiber optic,2023-07-12,No
+CUST-01160,22,80.82,Two year,4,No,2022-04-07,Yes
+CUST-01161,7,23.8,Month-to-month,0,Fiber optic,2021-02-20,Yes
+CUST-01162,55,32.84,Month-to-month,0,No,2023-05-30,No
+CUST-01163,49,25.58,Month-to-month,2,DSL,2023-10-05,No
+CUST-01164,26,110.5,Month-to-month,2,DSL,2024-02-07,Yes
+CUST-01165,4,33.48,Month-to-month,1,DSL,2021-09-13,Yes
+CUST-01166,26,104.97,Month-to-month,3,DSL,2021-08-04,Yes
+CUST-01167,60,55.1,One year,4,Fiber optic,2024-01-17,No
+CUST-01168,18,100.06,Month-to-month,3,DSL,2023-04-23,Yes
+CUST-01169,36,56.5,Two year,1,Fiber optic,2020-02-08,Yes
+CUST-01170,20,46.77,Two year,2,Fiber optic,2022-10-21,No
+CUST-01171,3,29.37,Month-to-month,2,Fiber optic,2021-09-14,Yes
+CUST-01172,18,48.07,Month-to-month,2,Fiber optic,2023-11-29,Yes
+CUST-01173,51,67.15,Two year,0,Fiber optic,2023-02-09,No
+CUST-01174,49,101.75,One year,1,Fiber optic,2022-07-28,No
+CUST-01175,31,65.25,Month-to-month,1,No,2021-02-02,No
+CUST-01176,18,117.14,Two year,0,Fiber optic,2021-02-27,No
+CUST-01177,12,74.16,Two year,1,No,2021-03-26,No
+CUST-01178,71,22.49,One year,1,Fiber optic,2020-04-19,No
+CUST-01179,45,61.54,Month-to-month,2,Fiber optic,2022-03-06,Yes
+CUST-01180,65,88.89,Two year,1,Fiber optic,2021-10-10,No
+CUST-01181,16,43.43,Month-to-month,3,Fiber optic,2023-04-04,Yes
+CUST-01182,45,89.86,One year,1,Fiber optic,2020-01-20,No
+CUST-01183,37,70.37,Month-to-month,4,No,2022-04-14,No
+CUST-01184,50,22.57,Two year,2,DSL,2021-07-01,No
+CUST-01185,24,97.44,Month-to-month,4,Fiber optic,2022-03-29,Yes
+CUST-01186,48,76.04,Month-to-month,4,Fiber optic,2022-05-21,Yes
+CUST-01187,4,28.25,Month-to-month,3,No,2022-02-21,Yes
+CUST-01188,51,67.52,Month-to-month,5,DSL,2020-02-03,No
+CUST-01189,46,48.73,Month-to-month,3,No,2022-08-25,No
+CUST-01190,40,107.97,Month-to-month,2,DSL,2020-07-02,Yes
+CUST-01191,14,48.49,One year,1,Fiber optic,2021-01-08,No
+CUST-01192,10,114.17,Month-to-month,2,No,2020-05-24,Yes
+CUST-01193,27,74.61,Month-to-month,1,Fiber optic,2020-01-25,Yes
+CUST-01194,13,52.36,Month-to-month,1,No,2022-07-15,Yes
+CUST-01195,4,101.35,Month-to-month,5,Fiber optic,2023-11-16,Yes
+CUST-01196,15,89.74,Two year,6,DSL,2020-06-24,Yes
+CUST-01197,29,61.4,Month-to-month,4,No,2020-04-11,No
+CUST-01198,42,82.96,Month-to-month,1,Fiber optic,2022-01-15,Yes
+CUST-01199,25,97.86,Month-to-month,2,No,2022-10-01,No
+CUST-01200,22,105.16,Month-to-month,1,Fiber optic,2020-07-30,Yes
+CUST-01201,43,101.64,Month-to-month,0,No,2021-02-03,Yes
+CUST-01202,55,36.61,One year,2,DSL,2020-11-26,No
+CUST-01203,2,102.84,Month-to-month,4,No,2023-09-23,Yes
+CUST-01204,25,25.86,Month-to-month,2,DSL,2020-04-05,Yes
+CUST-01205,0,40.02,Month-to-month,4,Fiber optic,2020-03-01,Yes
+CUST-01206,56,82.29,Month-to-month,1,DSL,2021-11-03,No
+CUST-01207,70,31.47,Two year,0,No,2021-03-13,No
+CUST-01208,62,80.33,One year,1,No,2020-04-02,No
+CUST-01209,46,50.8,One year,3,No,2021-05-05,No
+CUST-01210,12,62.95,Month-to-month,1,Fiber optic,2022-02-12,Yes
+CUST-01211,62,51.52,Month-to-month,1,DSL,2024-02-07,No
+CUST-01212,37,27.02,One year,3,DSL,2023-03-31,Yes
+CUST-01213,31,70.08,One year,4,Fiber optic,2022-01-27,Yes
+CUST-01214,28,116.36,Month-to-month,4,Fiber optic,2020-05-06,Yes
+CUST-01215,59,81.18,Month-to-month,3,Fiber optic,2023-02-21,Yes
+CUST-01216,40,50.0,Two year,0,DSL,2023-12-30,No
+CUST-01217,29,115.61,One year,2,No,2022-07-22,Yes
+CUST-01218,28,58.92,Month-to-month,2,Fiber optic,2021-11-26,No
+CUST-01219,52,89.75,Month-to-month,1,No,2023-02-10,Yes
+CUST-01220,42,83.41,Month-to-month,2,Fiber optic,2022-10-27,No
+CUST-01221,10,115.29,Month-to-month,1,Fiber optic,2023-10-13,No
+CUST-01222,17,111.46,One year,1,Fiber optic,2023-06-01,No
+CUST-01223,0,34.8,Month-to-month,2,No,2022-03-08,Yes
+CUST-01224,39,28.57,Month-to-month,0,Fiber optic,2021-07-11,Yes
+CUST-01225,38,100.96,Month-to-month,1,No,2023-02-23,No
+CUST-01226,65,110.49,One year,5,Fiber optic,2024-01-26,No
+CUST-01227,48,69.3,One year,2,DSL,2023-12-02,No
+CUST-01228,45,89.08,One year,1,Fiber optic,2023-11-25,No
+CUST-01229,49,26.98,One year,2,Fiber optic,2023-09-26,No
+CUST-01230,22,41.98,One year,1,Fiber optic,2021-02-09,No
+CUST-01231,65,34.94,Month-to-month,2,Fiber optic,2021-07-11,Yes
+CUST-01232,66,80.12,Month-to-month,1,DSL,2022-11-06,No
+CUST-01233,32,39.75,One year,1,Fiber optic,2020-11-13,No
+CUST-01234,50,25.98,One year,5,Fiber optic,2023-07-06,No
+CUST-01235,70,50.22,Month-to-month,0,DSL,2022-11-25,No
+CUST-01236,35,87.72,One year,0,Fiber optic,2021-11-09,No
+CUST-01237,23,77.79,Month-to-month,3,DSL,2022-01-07,Yes
+CUST-01238,27,53.07,Month-to-month,1,DSL,2022-09-08,Yes
+CUST-01239,1,103.35,Month-to-month,3,DSL,2020-11-01,Yes
+CUST-01240,9,47.63,Month-to-month,3,Fiber optic,2021-09-14,Yes
+CUST-01241,11,46.05,Month-to-month,0,Fiber optic,2021-03-19,Yes
+CUST-01242,64,75.99,Two year,2,No,2023-05-06,No
+CUST-01243,67,67.82,One year,1,Fiber optic,2023-07-25,No
+CUST-01244,61,64.6,Month-to-month,2,Fiber optic,2021-12-09,No
+CUST-01245,54,35.58,Month-to-month,1,Fiber optic,2021-11-10,Yes
+CUST-01246,36,70.46,Month-to-month,3,DSL,2023-08-26,Yes
+CUST-01247,19,45.9,Month-to-month,3,Fiber optic,2022-02-04,Yes
+CUST-01248,69,59.22,One year,0,Fiber optic,2021-04-06,No
+CUST-01249,62,93.36,Month-to-month,3,DSL,2024-01-28,No
+CUST-01250,68,113.69,One year,0,No,2021-04-21,No
+CUST-01251,41,97.39,Month-to-month,2,Fiber optic,2022-12-02,Yes
+CUST-01252,16,60.56,One year,1,Fiber optic,2023-11-22,No
+CUST-01253,57,79.3,One year,2,Fiber optic,2023-02-13,Yes
+CUST-01254,5,94.65,One year,1,DSL,2023-12-02,No
+CUST-01255,22,61.42,Two year,2,No,2022-08-22,No
+CUST-01256,3,56.02,One year,3,DSL,2020-07-02,Yes
+CUST-01257,8,33.52,One year,2,,2020-01-18,Yes
+CUST-01258,62,93.63,Month-to-month,1,Fiber optic,2022-09-17,Yes
+CUST-01259,41,103.85,Two year,3,DSL,2021-02-05,No
+CUST-01260,11,51.66,Month-to-month,0,,2023-03-06,No
+CUST-01261,34,98.35,Month-to-month,1,No,2022-12-17,No
+CUST-01262,49,81.02,Month-to-month,0,DSL,2022-08-17,No
+CUST-01263,71,98.41,Month-to-month,1,DSL,2020-01-17,Yes
+CUST-01264,39,61.13,Month-to-month,3,Fiber optic,2021-11-12,Yes
+CUST-01265,58,94.76,Month-to-month,2,Fiber optic,2023-04-15,Yes
+CUST-01266,5,60.85,Month-to-month,1,Fiber optic,2023-07-30,Yes
+CUST-01267,12,28.88,One year,0,DSL,2023-11-02,No
+CUST-01268,59,75.06,Month-to-month,1,Fiber optic,2023-01-29,Yes
+CUST-01269,15,65.43,Month-to-month,2,No,2021-11-30,Yes
+CUST-01270,4,,One year,2,DSL,2021-03-24,Yes
+CUST-01271,22,109.21,Two year,3,Fiber optic,2022-07-30,Yes
+CUST-01272,52,58.29,Month-to-month,2,DSL,2023-06-19,Yes
+CUST-01273,66,23.91,Month-to-month,4,No,2023-03-06,No
+CUST-01274,71,58.21,Month-to-month,3,Fiber optic,2023-02-25,No
+CUST-01275,5,62.45,Two year,5,No,2021-01-14,Yes
+CUST-01276,39,106.16,Month-to-month,3,DSL,2020-01-14,Yes
+CUST-01277,41,99.92,Month-to-month,3,DSL,2024-02-01,Yes
+CUST-01278,22,40.0,Two year,1,DSL,2022-05-15,No
+CUST-01279,19,103.9,One year,2,Fiber optic,2022-04-29,Yes
+CUST-01280,62,44.79,Month-to-month,2,Fiber optic,2022-12-30,Yes
+CUST-01281,29,54.19,One year,2,DSL,2023-10-20,No
+CUST-01282,9,27.68,Two year,2,DSL,2020-09-30,Yes
+CUST-01283,11,25.54,Month-to-month,4,,2021-08-28,Yes
+CUST-01284,26,88.09,One year,1,,2022-07-19,Yes
+CUST-01285,1,112.33,Month-to-month,2,No,2023-12-10,Yes
+CUST-01286,46,69.3,One year,2,Fiber optic,2020-03-25,No
+CUST-01287,55,104.41,One year,2,Fiber optic,2023-01-16,Yes
+CUST-01288,10,99.38,Two year,3,DSL,2024-01-23,Yes
+CUST-01289,24,86.47,Month-to-month,3,Fiber optic,2021-04-11,Yes
+CUST-01290,43,117.82,Month-to-month,1,DSL,2020-03-14,Yes
+CUST-01291,13,100.22,One year,1,DSL,2021-09-17,No
+CUST-01292,55,47.48,One year,2,Fiber optic,2021-09-28,No
+CUST-01293,5,98.9,One year,1,Fiber optic,2023-08-02,No
+CUST-01294,23,89.27,One year,1,Fiber optic,2023-06-16,No
+CUST-01295,42,59.95,Month-to-month,1,Fiber optic,2023-06-01,Yes
+CUST-01296,49,27.68,Month-to-month,1,DSL,2020-03-30,Yes
+CUST-01297,56,41.44,One year,1,DSL,2021-12-03,No
+CUST-01298,43,99.72,Month-to-month,3,DSL,2020-01-06,Yes
+CUST-01299,24,44.85,One year,1,No,2023-08-13,No
+CUST-01300,21,119.79,Two year,1,Fiber optic,2023-07-22,No
+CUST-01301,18,89.4,Month-to-month,2,DSL,2020-08-02,No
+CUST-01302,63,67.72,Month-to-month,1,DSL,2022-01-07,No
+CUST-01303,29,77.04,Month-to-month,4,,2021-11-09,No
+CUST-01304,37,81.09,One year,1,DSL,2021-01-24,Yes
+CUST-01305,49,116.89,One year,3,DSL,2022-10-26,No
+CUST-01306,40,36.17,Two year,3,Fiber optic,2021-05-01,Yes
+CUST-01307,11,47.24,Month-to-month,1,Fiber optic,2020-06-17,Yes
+CUST-01308,56,90.96,Month-to-month,1,Fiber optic,2023-10-20,Yes
+CUST-01309,63,43.99,One year,3,DSL,2020-05-09,No
+CUST-01310,14,107.13,One year,2,Fiber optic,2024-02-01,No
+CUST-01311,32,54.65,Two year,2,No,2023-02-09,No
+CUST-01312,65,38.08,One year,0,DSL,2021-02-27,No
+CUST-01313,65,24.76,Month-to-month,0,DSL,2021-12-25,Yes
+CUST-01314,36,79.56,Month-to-month,2,DSL,2022-02-20,Yes
+CUST-01315,25,102.53,Month-to-month,3,Fiber optic,2021-03-03,Yes
+CUST-01316,50,,Month-to-month,1,Fiber optic,2023-01-12,Yes
+CUST-01317,12,111.75,Month-to-month,3,Fiber optic,2021-05-06,No
+CUST-01318,24,95.77,Month-to-month,2,Fiber optic,2023-12-04,Yes
+CUST-01319,19,26.13,Month-to-month,3,Fiber optic,2020-11-08,Yes
+CUST-01320,67,77.26,One year,0,Fiber optic,2020-11-12,No
+CUST-01321,10,76.74,Month-to-month,1,DSL,2023-07-05,Yes
+CUST-01322,7,40.24,Month-to-month,1,Fiber optic,2022-01-18,Yes
+CUST-01323,52,53.45,Two year,4,No,2020-01-06,No
+CUST-01324,14,65.83,Month-to-month,2,Fiber optic,2020-01-06,Yes
+CUST-01325,46,24.81,One year,3,DSL,2021-04-17,Yes
+CUST-01326,35,34.98,Two year,4,No,2022-05-08,No
+CUST-01327,23,36.4,Month-to-month,1,No,2020-05-01,No
+CUST-01328,61,57.92,One year,0,DSL,2023-08-07,No
+CUST-01329,53,94.74,Month-to-month,2,DSL,2022-01-26,Yes
+CUST-01330,12,103.13,One year,1,No,2022-11-14,Yes
+CUST-01331,45,,One year,5,DSL,2020-12-06,Yes
+CUST-01332,7,95.19,Month-to-month,1,Fiber optic,2022-09-04,Yes
+CUST-01333,47,87.07,Month-to-month,3,Fiber optic,2022-04-03,Yes
+CUST-01334,39,109.07,Month-to-month,1,Fiber optic,2023-08-07,Yes
+CUST-01335,19,116.88,Two year,3,DSL,2021-04-23,Yes
+CUST-01336,50,32.45,Two year,2,No,2022-06-21,No
+CUST-01337,65,28.07,Month-to-month,0,No,2023-06-16,No
+CUST-01338,43,99.97,Two year,2,Fiber optic,2020-03-09,Yes
+CUST-01339,56,36.22,Month-to-month,3,,2023-07-12,No
+CUST-01340,50,39.46,Month-to-month,2,DSL,2020-10-02,No
+CUST-01341,34,108.2,Two year,2,Fiber optic,2020-11-19,Yes
+CUST-01342,11,113.9,Month-to-month,4,Fiber optic,2023-12-11,Yes
+CUST-01343,11,51.85,Month-to-month,3,DSL,2023-11-08,Yes
+CUST-01344,36,104.22,Month-to-month,3,No,2021-09-07,Yes
+CUST-01345,49,105.89,Month-to-month,0,No,2022-12-21,Yes
+CUST-01346,48,80.54,Month-to-month,7,Fiber optic,2022-07-11,Yes
+CUST-01347,11,76.61,One year,0,Fiber optic,2020-05-27,Yes
+CUST-01348,34,77.58,Month-to-month,0,Fiber optic,2023-05-13,Yes
+CUST-01349,39,50.13,One year,3,DSL,2022-06-15,No
+CUST-01350,10,81.89,Month-to-month,7,No,2022-09-08,No
+CUST-01351,2,44.36,Month-to-month,2,DSL,2022-09-07,Yes
+CUST-01352,46,37.76,Two year,3,DSL,2022-03-28,No
+CUST-01353,51,61.3,Month-to-month,1,No,2021-01-14,Yes
+CUST-01354,41,90.58,Month-to-month,5,Fiber optic,2020-04-16,No
+CUST-01355,3,,Month-to-month,2,No,2023-07-04,Yes
+CUST-01356,16,116.49,Month-to-month,2,No,2023-11-26,Yes
+CUST-01357,63,84.65,Month-to-month,4,DSL,2023-04-15,Yes
+CUST-01358,64,34.13,Month-to-month,2,Fiber optic,2022-03-13,No
+CUST-01359,13,36.12,Two year,3,Fiber optic,2020-04-15,No
+CUST-01360,38,29.31,Month-to-month,1,Fiber optic,2023-12-17,No
+CUST-01361,4,39.12,Month-to-month,3,Fiber optic,2020-11-02,No
+CUST-01362,3,79.8,Month-to-month,0,Fiber optic,2023-06-02,Yes
+CUST-01363,19,103.83,Two year,4,DSL,2020-06-15,Yes
+CUST-01364,16,109.39,Month-to-month,2,DSL,2022-08-18,No
+CUST-01365,71,60.0,Month-to-month,2,Fiber optic,2023-11-17,No
+CUST-01366,24,75.86,Month-to-month,3,DSL,2023-10-09,Yes
+CUST-01367,11,100.92,One year,4,No,2021-11-15,Yes
+CUST-01368,22,51.21,Month-to-month,3,Fiber optic,2021-03-04,Yes
+CUST-01369,60,79.57,One year,0,DSL,2021-03-10,No
+CUST-01370,2,37.41,Month-to-month,1,No,2020-09-09,Yes
+CUST-01371,8,67.65,Two year,3,DSL,2021-04-04,Yes
+CUST-01372,38,37.31,Month-to-month,1,DSL,2021-05-28,No
+CUST-01373,52,66.24,Month-to-month,2,Fiber optic,2021-07-07,No
+CUST-01374,63,59.68,Month-to-month,1,No,2022-11-16,No
+CUST-01375,21,63.33,Month-to-month,5,DSL,2022-05-06,Yes
+CUST-01376,4,44.37,One year,1,DSL,2022-10-09,Yes
+CUST-01377,31,33.6,Month-to-month,3,Fiber optic,2021-03-19,No
+CUST-01378,37,47.57,Month-to-month,1,Fiber optic,2023-02-23,No
+CUST-01379,7,43.96,One year,4,No,2021-02-10,No
+CUST-01380,22,93.43,Two year,1,Fiber optic,2021-05-10,Yes
+CUST-01381,42,91.7,One year,2,Fiber optic,2024-01-16,No
+CUST-01382,59,78.45,Month-to-month,2,Fiber optic,2021-02-01,Yes
+CUST-01383,54,29.13,Month-to-month,3,DSL,2022-10-11,Yes
+CUST-01384,51,76.63,Month-to-month,0,Fiber optic,2020-11-04,Yes
+CUST-01385,23,27.92,Two year,3,Fiber optic,2023-01-29,No
+CUST-01386,25,21.82,Month-to-month,3,Fiber optic,2022-05-07,Yes
+CUST-01387,57,55.26,Month-to-month,2,No,2021-05-28,Yes
+CUST-01388,69,44.05,One year,4,Fiber optic,2022-11-18,No
+CUST-01389,45,79.46,Month-to-month,2,Fiber optic,2022-02-26,Yes
+CUST-01390,51,112.86,Month-to-month,2,Fiber optic,2023-03-29,Yes
+CUST-01391,59,91.99,Month-to-month,2,DSL,2021-11-15,No
+CUST-01392,44,96.74,Month-to-month,2,Fiber optic,2020-06-17,No
+CUST-01393,26,115.09,Two year,2,Fiber optic,2023-11-18,No
+CUST-01394,43,83.41,Two year,2,Fiber optic,2020-09-06,Yes
+CUST-01395,32,77.77,One year,0,No,2022-04-27,Yes
+CUST-01396,30,80.19,Month-to-month,3,DSL,2021-01-07,Yes
+CUST-01397,14,106.58,One year,2,Fiber optic,2021-10-22,No
+CUST-01398,71,58.81,Month-to-month,4,Fiber optic,2022-02-15,No
+CUST-01399,61,99.53,Month-to-month,3,Fiber optic,2021-03-29,No
+CUST-01400,1,85.23,Month-to-month,2,No,2023-05-16,Yes
+CUST-01401,47,50.46,One year,1,Fiber optic,2022-02-16,No
+CUST-01402,43,21.37,Month-to-month,0,DSL,2020-01-07,No
+CUST-01403,15,40.99,Month-to-month,1,,2021-03-11,No
+CUST-01404,68,90.0,Two year,0,DSL,2023-02-28,No
+CUST-01405,39,77.97,Month-to-month,2,No,2021-06-18,Yes
+CUST-01406,0,47.46,One year,2,No,2022-06-14,Yes
+CUST-01407,58,63.43,Month-to-month,3,No,2022-08-08,Yes
+CUST-01408,12,86.11,Month-to-month,1,Fiber optic,2022-06-17,Yes
+CUST-01409,43,32.71,Two year,2,Fiber optic,2021-01-12,No
+CUST-01410,54,63.23,Month-to-month,0,Fiber optic,2023-09-30,Yes
+CUST-01411,47,61.66,One year,2,Fiber optic,2020-10-30,No
+CUST-01412,22,74.26,Month-to-month,1,Fiber optic,2020-06-26,No
+CUST-01413,31,72.19,Month-to-month,2,DSL,2021-04-21,No
+CUST-01414,34,56.77,Month-to-month,1,Fiber optic,2021-03-01,Yes
+CUST-01415,42,96.27,Month-to-month,3,DSL,2024-01-02,Yes
+CUST-01416,68,26.72,Two year,1,DSL,2020-01-29,Yes
+CUST-01417,62,23.55,Month-to-month,3,DSL,2024-02-01,Yes
+CUST-01418,36,62.03,Month-to-month,3,Fiber optic,2020-07-18,No
+CUST-01419,44,109.67,One year,6,Fiber optic,2023-07-17,No
+CUST-01420,70,47.76,Month-to-month,3,Fiber optic,2022-05-27,Yes
+CUST-01421,6,37.23,Month-to-month,0,Fiber optic,2020-08-30,Yes
+CUST-01422,48,112.82,Two year,2,DSL,2023-02-09,No
+CUST-01423,9,36.82,Month-to-month,2,DSL,2020-08-31,Yes
+CUST-01424,28,57.48,Month-to-month,2,DSL,2022-10-10,No
+CUST-01425,56,92.9,Month-to-month,1,No,2020-12-08,Yes
+CUST-01426,9,46.09,Two year,0,Fiber optic,2021-09-14,Yes
+CUST-01427,66,42.98,One year,3,DSL,2021-12-27,No
+CUST-01428,9,59.77,One year,2,No,2020-07-28,Yes
+CUST-01429,36,98.74,One year,1,Fiber optic,2023-07-03,No
+CUST-01430,28,111.1,Month-to-month,3,No,2020-05-29,Yes
+CUST-01431,64,23.13,Two year,3,Fiber optic,2021-06-16,No
+CUST-01432,13,36.51,One year,2,Fiber optic,2022-08-08,Yes
+CUST-01433,2,115.86,One year,3,Fiber optic,2022-12-26,Yes
+CUST-01434,37,79.28,Month-to-month,0,Fiber optic,2020-11-29,No
+CUST-01435,71,75.14,Two year,4,No,2022-12-07,No
+CUST-01436,3,101.35,Month-to-month,1,DSL,2022-02-17,No
+CUST-01437,50,23.98,Two year,4,No,2022-02-09,No
+CUST-01438,61,21.38,Month-to-month,3,Fiber optic,2020-12-01,Yes
+CUST-01439,28,116.75,One year,0,DSL,2020-11-21,No
+CUST-01440,35,,Two year,1,DSL,2023-03-14,Yes
+CUST-01441,53,94.74,Month-to-month,1,DSL,2021-12-19,No
+CUST-01442,26,35.57,Month-to-month,4,,2021-07-08,No
+CUST-01443,42,67.66,Month-to-month,1,DSL,2020-04-19,Yes
+CUST-01444,46,113.73,Month-to-month,5,Fiber optic,2022-07-29,Yes
+CUST-01445,69,113.36,One year,0,Fiber optic,2022-12-29,No
+CUST-01446,28,20.92,Two year,2,No,2023-09-15,Yes
+CUST-01447,43,95.25,Month-to-month,0,DSL,2021-01-18,Yes
+CUST-01448,62,20.62,Month-to-month,1,DSL,2020-11-03,No
+CUST-01449,9,118.43,Month-to-month,1,Fiber optic,2022-07-20,Yes
+CUST-01450,38,61.7,Month-to-month,2,Fiber optic,2021-07-03,Yes
+CUST-01451,31,117.35,One year,2,No,2021-11-21,No
+CUST-01452,22,56.77,Two year,1,DSL,2023-11-13,Yes
+CUST-01453,57,49.32,Month-to-month,0,DSL,2022-10-12,Yes
+CUST-01454,21,51.63,Month-to-month,1,DSL,2022-05-21,Yes
+CUST-01455,61,93.07,One year,2,Fiber optic,2022-08-15,No
+CUST-01456,41,39.97,Month-to-month,1,DSL,2021-07-11,No
+CUST-01457,41,106.41,Two year,3,Fiber optic,2020-10-29,Yes
+CUST-01458,23,79.06,Two year,2,Fiber optic,2022-03-31,Yes
+CUST-01459,52,116.99,Month-to-month,2,Fiber optic,2020-07-03,Yes
+CUST-01460,23,118.71,Month-to-month,4,DSL,2021-08-10,Yes
+CUST-01461,41,,Month-to-month,1,Fiber optic,2021-10-22,Yes
+CUST-01462,60,115.58,One year,1,DSL,2023-11-17,No
+CUST-01463,47,24.65,Two year,1,Fiber optic,2023-11-02,No
+CUST-01464,15,22.79,Month-to-month,2,No,2022-01-06,No
+CUST-01465,36,114.39,Month-to-month,0,Fiber optic,2021-02-22,No
+CUST-01466,65,116.24,One year,0,DSL,2020-02-21,No
+CUST-01467,42,34.72,Two year,1,,2022-05-01,Yes
+CUST-01468,0,64.24,Month-to-month,1,DSL,2022-12-23,Yes
+CUST-01469,6,69.41,Two year,1,Fiber optic,2020-02-12,Yes
+CUST-01470,67,106.03,Month-to-month,3,DSL,2023-08-18,No
+CUST-01471,31,82.79,One year,6,No,2022-07-18,Yes
+CUST-01472,29,97.46,One year,3,Fiber optic,2021-09-17,No
+CUST-01473,16,68.51,Month-to-month,5,DSL,2022-09-02,No
+CUST-01474,67,84.84,Two year,3,DSL,2023-06-19,No
+CUST-01475,26,93.54,Two year,0,DSL,2022-09-23,No
+CUST-01476,6,93.79,Two year,1,Fiber optic,2022-04-03,No
+CUST-01477,11,20.17,Two year,2,DSL,2023-01-17,No
+CUST-01478,55,29.99,Month-to-month,3,DSL,2020-02-06,No
+CUST-01479,43,56.37,Two year,1,Fiber optic,2023-05-24,No
+CUST-01480,67,26.12,Two year,3,DSL,2020-12-18,No
+CUST-01481,20,58.3,Month-to-month,1,DSL,2020-02-25,Yes
+CUST-01482,14,58.96,Month-to-month,2,DSL,2022-10-02,Yes
+CUST-01483,14,112.02,One year,1,DSL,2023-02-28,Yes
+CUST-01484,63,76.71,One year,2,Fiber optic,2020-05-14,No
+CUST-01485,43,90.64,Month-to-month,2,Fiber optic,2022-12-26,Yes
+CUST-01486,27,108.72,Month-to-month,3,Fiber optic,2021-07-09,Yes
+CUST-01487,20,64.21,Month-to-month,2,Fiber optic,2022-07-08,Yes
+CUST-01488,23,20.2,One year,1,Fiber optic,2022-09-14,No
+CUST-01489,34,48.53,Month-to-month,1,DSL,2023-08-24,No
+CUST-01490,32,101.42,One year,4,Fiber optic,2022-08-21,Yes
+CUST-01491,65,110.18,One year,1,DSL,2021-03-03,No
+CUST-01492,22,55.15,One year,2,No,2021-09-12,No
+CUST-01493,21,49.4,One year,5,DSL,2023-02-16,Yes
+CUST-01494,57,112.45,Two year,2,,2022-01-15,No
+CUST-01495,68,55.11,Month-to-month,1,DSL,2020-05-10,Yes
+CUST-01496,45,85.22,Month-to-month,2,Fiber optic,2022-05-04,No
+CUST-01497,39,48.03,One year,4,Fiber optic,2020-11-16,No
+CUST-01498,24,29.79,Month-to-month,2,Fiber optic,2022-08-06,Yes
+CUST-01499,17,70.12,Month-to-month,1,No,2021-03-23,Yes
+CUST-01500,52,112.32,One year,1,Fiber optic,2023-04-22,No
+CUST-01501,8,81.86,One year,2,No,2023-08-30,No
+CUST-01502,5,40.88,Two year,1,No,2023-04-11,Yes
+CUST-01503,10,88.24,Month-to-month,3,Fiber optic,2020-08-29,Yes
+CUST-01504,62,96.84,One year,5,DSL,2022-09-20,No
+CUST-01505,29,52.08,Month-to-month,4,DSL,2024-01-27,Yes
+CUST-01506,11,75.92,Month-to-month,3,DSL,2020-11-10,Yes
+CUST-01507,30,88.2,One year,0,DSL,2021-10-08,Yes
+CUST-01508,71,36.04,Month-to-month,2,DSL,2024-01-13,No
+CUST-01509,58,116.41,Two year,3,DSL,2020-01-01,No
+CUST-01510,42,65.13,Month-to-month,1,Fiber optic,2020-03-26,Yes
+CUST-01511,71,117.97,One year,1,DSL,2023-10-24,No
+CUST-01512,25,38.96,Month-to-month,1,DSL,2022-10-15,Yes
+CUST-01513,54,68.38,One year,1,No,2022-02-13,Yes
+CUST-01514,25,36.59,Month-to-month,1,Fiber optic,2020-03-03,Yes
+CUST-01515,45,,One year,1,DSL,2023-04-23,No
+CUST-01516,3,43.79,Two year,3,No,2021-08-11,Yes
+CUST-01517,37,60.32,One year,3,DSL,2022-10-30,No
+CUST-01518,33,63.11,Month-to-month,1,Fiber optic,2022-11-04,Yes
+CUST-01519,60,108.65,Two year,0,No,2021-05-21,No
+CUST-01520,7,83.57,Month-to-month,2,No,2021-04-24,Yes
+CUST-01521,60,63.44,Month-to-month,3,DSL,2022-03-31,No
+CUST-01522,37,118.8,Month-to-month,1,,2020-12-18,Yes
+CUST-01523,16,81.42,One year,2,DSL,2020-06-01,No
+CUST-01524,45,52.27,Two year,1,Fiber optic,2022-08-29,No
+CUST-01525,39,89.13,Two year,3,Fiber optic,2023-07-24,Yes
+CUST-01526,33,69.57,Month-to-month,1,DSL,2020-08-30,Yes
+CUST-01527,65,108.12,Two year,1,Fiber optic,2022-04-24,Yes
+CUST-01528,68,109.65,One year,2,DSL,2020-08-28,No
+CUST-01529,24,56.74,Month-to-month,3,DSL,2020-01-21,No
+CUST-01530,6,,Month-to-month,0,DSL,2023-02-09,Yes
+CUST-01531,60,46.58,One year,1,Fiber optic,2023-06-02,No
+CUST-01532,61,82.66,Two year,3,Fiber optic,2022-12-25,No
+CUST-01533,59,119.23,One year,2,No,2021-12-12,No
+CUST-01534,29,103.26,Month-to-month,3,No,2023-08-23,No
+CUST-01535,28,56.64,Two year,1,Fiber optic,2024-01-09,Yes
+CUST-01536,24,29.54,Month-to-month,6,,2021-02-11,Yes
+CUST-01537,3,116.67,Month-to-month,1,Fiber optic,2020-12-25,Yes
+CUST-01538,21,58.96,Month-to-month,5,Fiber optic,2020-11-17,No
+CUST-01539,6,49.34,Month-to-month,2,Fiber optic,2023-10-16,Yes
+CUST-01540,21,51.63,Month-to-month,1,No,2021-10-15,Yes
+CUST-01541,27,68.99,Month-to-month,1,DSL,2022-11-30,No
+CUST-01542,26,115.68,One year,2,DSL,2023-01-30,No
+CUST-01543,64,118.66,Month-to-month,5,DSL,2020-07-13,No
+CUST-01544,3,49.61,Two year,1,DSL,2022-03-26,Yes
+CUST-01545,53,55.15,Month-to-month,1,Fiber optic,2021-09-05,Yes
+CUST-01546,37,71.18,Month-to-month,1,DSL,2022-04-14,Yes
+CUST-01547,7,20.82,Two year,2,DSL,2023-08-04,No
+CUST-01548,11,37.48,Month-to-month,2,,2020-02-18,Yes
+CUST-01549,2,113.61,Month-to-month,1,No,2021-11-06,Yes
+CUST-01550,54,22.94,One year,1,No,2021-10-29,No
+CUST-01551,5,30.1,Month-to-month,1,Fiber optic,2023-05-26,No
+CUST-01552,17,62.06,Month-to-month,2,Fiber optic,2023-07-14,Yes
+CUST-01553,5,93.15,Month-to-month,2,Fiber optic,2023-10-14,Yes
+CUST-01554,30,46.89,One year,3,No,2021-07-08,No
+CUST-01555,3,50.6,One year,2,Fiber optic,2021-04-17,No
+CUST-01556,0,,Two year,0,Fiber optic,2023-08-03,Yes
+CUST-01557,44,107.26,Month-to-month,1,Fiber optic,2020-05-01,No
+CUST-01558,44,42.61,Month-to-month,1,Fiber optic,2023-08-31,No
+CUST-01559,61,76.24,Month-to-month,2,DSL,2022-12-05,No
+CUST-01560,0,119.99,Month-to-month,2,Fiber optic,2022-05-24,Yes
+CUST-01561,17,92.85,Month-to-month,0,Fiber optic,2023-11-12,No
+CUST-01562,29,53.64,Two year,1,No,2023-08-30,No
+CUST-01563,34,96.55,Month-to-month,4,DSL,2022-10-30,Yes
+CUST-01564,59,115.39,Month-to-month,0,No,2020-10-26,Yes
+CUST-01565,21,57.35,Month-to-month,4,Fiber optic,2023-11-10,No
+CUST-01566,63,90.8,Month-to-month,1,No,2021-07-15,No
+CUST-01567,17,27.58,One year,2,,2024-01-28,No
+CUST-01568,38,109.53,One year,0,Fiber optic,2020-08-20,No
+CUST-01569,1,29.63,Two year,5,DSL,2020-08-23,Yes
+CUST-01570,15,57.29,Two year,3,Fiber optic,2020-02-29,No
+CUST-01571,17,74.25,One year,0,DSL,2023-09-29,Yes
+CUST-01572,53,46.36,Month-to-month,1,Fiber optic,2020-04-25,Yes
+CUST-01573,22,84.93,One year,4,DSL,2020-02-17,Yes
+CUST-01574,47,75.44,One year,3,Fiber optic,2023-04-13,No
+CUST-01575,66,91.72,Month-to-month,1,No,2020-01-27,Yes
+CUST-01576,11,55.41,Month-to-month,0,DSL,2021-07-16,Yes
+CUST-01577,9,74.6,Month-to-month,1,No,2023-08-23,Yes
+CUST-01578,40,101.22,Month-to-month,4,DSL,2020-07-31,Yes
+CUST-01579,54,101.07,Month-to-month,3,Fiber optic,2022-12-03,No
+CUST-01580,51,91.42,Month-to-month,2,Fiber optic,2021-02-12,No
+CUST-01581,47,74.19,One year,2,Fiber optic,2021-11-13,No
+CUST-01582,4,87.33,Month-to-month,2,Fiber optic,2023-05-07,Yes
+CUST-01583,10,28.69,One year,0,No,2021-08-19,No
+CUST-01584,6,67.13,Month-to-month,5,DSL,2020-02-17,Yes
+CUST-01585,44,106.01,Month-to-month,0,Fiber optic,2023-10-25,Yes
+CUST-01586,8,80.74,One year,1,Fiber optic,2023-02-19,Yes
+CUST-01587,18,114.17,Two year,4,Fiber optic,2021-01-24,No
+CUST-01588,2,46.22,Month-to-month,2,Fiber optic,2023-06-16,Yes
+CUST-01589,69,29.63,Two year,0,No,2023-08-25,No
+CUST-01590,29,,Month-to-month,3,No,2020-11-23,No
+CUST-01591,27,29.09,Month-to-month,3,Fiber optic,2022-11-18,No
+CUST-01592,17,98.21,One year,0,DSL,2020-02-24,Yes
+CUST-01593,58,45.67,Month-to-month,7,Fiber optic,2021-09-15,Yes
+CUST-01594,11,73.88,Month-to-month,1,No,2021-06-10,No
+CUST-01595,49,101.14,Month-to-month,4,,2021-12-22,Yes
+CUST-01596,3,98.8,Month-to-month,0,No,2023-12-07,Yes
+CUST-01597,11,69.6,One year,0,Fiber optic,2022-04-17,Yes
+CUST-01598,57,117.58,Two year,3,DSL,2021-05-17,No
+CUST-01599,50,69.76,Month-to-month,1,Fiber optic,2022-05-11,No
+CUST-01600,15,47.88,Month-to-month,0,DSL,2023-04-12,Yes
+CUST-01601,57,50.24,Month-to-month,2,No,2020-02-15,No
+CUST-01602,3,94.36,Month-to-month,2,Fiber optic,2023-01-17,Yes
+CUST-01603,60,63.71,Month-to-month,0,DSL,2021-03-31,Yes
+CUST-01604,39,,One year,6,No,2022-01-30,No
+CUST-01605,29,22.05,One year,4,No,2023-02-09,Yes
+CUST-01606,53,50.53,Month-to-month,3,Fiber optic,2023-01-07,No
+CUST-01607,67,106.04,One year,3,No,2023-12-10,No
+CUST-01608,56,100.35,One year,0,Fiber optic,2021-02-01,Yes
+CUST-01609,45,94.65,Month-to-month,1,Fiber optic,2021-04-23,No
+CUST-01610,11,22.31,Two year,2,No,2021-10-08,No
+CUST-01611,5,22.7,Month-to-month,2,DSL,2023-09-02,Yes
+CUST-01612,30,51.15,Two year,2,DSL,2021-03-13,No
+CUST-01613,58,67.45,Month-to-month,0,DSL,2021-09-29,No
+CUST-01614,68,110.97,Month-to-month,4,Fiber optic,2022-09-21,No
+CUST-01615,59,58.46,Month-to-month,0,No,2020-08-24,No
+CUST-01616,32,48.85,Two year,0,Fiber optic,2021-10-04,No
+CUST-01617,37,77.12,One year,2,No,2023-11-10,No
+CUST-01618,43,111.47,Month-to-month,2,No,2022-06-09,No
+CUST-01619,60,93.86,Month-to-month,0,Fiber optic,2021-01-20,No
+CUST-01620,45,,Month-to-month,1,Fiber optic,2022-06-10,Yes
+CUST-01621,29,38.22,One year,1,Fiber optic,2021-05-09,No
+CUST-01622,27,32.57,Two year,1,DSL,2022-05-28,Yes
+CUST-01623,27,74.41,One year,3,No,2022-01-25,Yes
+CUST-01624,29,,Month-to-month,3,Fiber optic,2023-02-19,No
+CUST-01625,38,115.5,Month-to-month,4,No,2021-06-06,No
+CUST-01626,11,57.15,Month-to-month,2,Fiber optic,2021-04-07,Yes
+CUST-01627,32,54.66,Month-to-month,0,DSL,2020-09-01,Yes
+CUST-01628,50,71.59,Month-to-month,0,Fiber optic,2022-09-14,No
+CUST-01629,40,88.49,One year,3,No,2022-05-05,Yes
+CUST-01630,70,76.6,One year,0,DSL,2021-12-03,No
+CUST-01631,30,92.3,One year,4,Fiber optic,2020-04-26,No
+CUST-01632,22,58.03,Month-to-month,3,DSL,2021-05-27,No
+CUST-01633,35,106.22,Two year,2,,2023-10-13,No
+CUST-01634,68,38.3,Month-to-month,3,DSL,2020-09-20,No
+CUST-01635,63,51.59,Month-to-month,1,DSL,2022-02-18,No
+CUST-01636,4,97.37,One year,3,Fiber optic,2021-05-18,No
+CUST-01637,49,53.57,One year,3,Fiber optic,2022-05-29,No
+CUST-01638,29,86.82,One year,3,Fiber optic,2023-11-12,No
+CUST-01639,63,48.78,Month-to-month,1,Fiber optic,2023-09-25,No
+CUST-01640,61,38.71,Two year,3,Fiber optic,2023-12-11,No
+CUST-01641,26,50.07,Month-to-month,2,DSL,2022-09-27,Yes
+CUST-01642,50,108.7,Month-to-month,2,DSL,2020-02-21,Yes
+CUST-01643,17,66.09,Two year,0,No,2023-09-13,Yes
+CUST-01644,71,42.54,One year,1,DSL,2022-05-21,No
+CUST-01645,56,52.14,Month-to-month,4,Fiber optic,2021-01-27,Yes
+CUST-01646,35,20.28,One year,0,Fiber optic,2023-07-14,No
+CUST-01647,47,95.58,Two year,1,Fiber optic,2022-01-10,Yes
+CUST-01648,48,42.57,Two year,1,DSL,2022-09-17,No
+CUST-01649,71,79.79,Month-to-month,1,Fiber optic,2022-03-05,No
+CUST-01650,67,22.51,Two year,3,No,2023-02-24,No
+CUST-01651,71,103.45,Month-to-month,1,Fiber optic,2021-06-04,Yes
+CUST-01652,62,38.74,Month-to-month,3,Fiber optic,2022-09-06,Yes
+CUST-01653,37,20.48,Two year,2,DSL,2021-07-13,No
+CUST-01654,5,50.12,Month-to-month,1,Fiber optic,2020-10-25,No
+CUST-01655,55,112.05,Month-to-month,2,DSL,2022-10-31,Yes
+CUST-01656,46,46.26,Two year,4,Fiber optic,2021-06-22,No
+CUST-01657,38,,Month-to-month,1,Fiber optic,2022-11-15,No
+CUST-01658,49,60.72,Month-to-month,1,Fiber optic,2021-02-26,No
+CUST-01659,8,49.42,Month-to-month,1,Fiber optic,2021-01-05,No
+CUST-01660,65,112.74,One year,0,DSL,2022-09-18,No
+CUST-01661,66,98.9,Month-to-month,2,DSL,2022-08-10,Yes
+CUST-01662,62,96.19,Two year,1,Fiber optic,2020-03-20,No
+CUST-01663,16,72.61,Two year,3,DSL,2023-04-11,No
+CUST-01664,61,102.49,Month-to-month,1,DSL,2022-01-20,No
+CUST-01665,66,65.84,Month-to-month,1,Fiber optic,2022-09-13,No
+CUST-01666,11,66.52,Month-to-month,3,DSL,2021-11-30,Yes
+CUST-01667,31,69.38,Month-to-month,1,DSL,2021-05-29,Yes
+CUST-01668,10,43.69,Month-to-month,1,Fiber optic,2020-01-26,Yes
+CUST-01669,20,112.37,Month-to-month,0,Fiber optic,2023-12-12,Yes
+CUST-01670,14,45.88,Two year,1,No,2024-01-01,No
+CUST-01671,52,39.82,One year,2,No,2022-06-27,No
+CUST-01672,71,44.38,One year,2,Fiber optic,2020-05-05,No
+CUST-01673,29,101.74,One year,1,Fiber optic,2020-11-27,Yes
+CUST-01674,5,96.85,Month-to-month,3,DSL,2020-09-14,Yes
+CUST-01675,14,62.71,Month-to-month,0,DSL,2023-09-09,Yes
+CUST-01676,51,21.38,One year,2,DSL,2020-05-26,No
+CUST-01677,32,117.57,One year,5,Fiber optic,2022-11-21,Yes
+CUST-01678,23,33.25,Two year,4,DSL,2023-03-08,Yes
+CUST-01679,6,105.14,One year,1,DSL,2021-10-01,Yes
+CUST-01680,65,98.17,One year,1,No,2023-05-02,No
+CUST-01681,70,113.81,Month-to-month,1,DSL,2020-03-04,No
+CUST-01682,40,97.34,Two year,5,Fiber optic,2021-05-27,Yes
+CUST-01683,60,53.14,Two year,1,DSL,2020-05-20,No
+CUST-01684,36,43.19,Month-to-month,1,Fiber optic,2020-12-06,Yes
+CUST-01685,12,57.77,Month-to-month,2,Fiber optic,2023-07-30,Yes
+CUST-01686,35,40.31,Month-to-month,2,Fiber optic,2020-12-12,Yes
+CUST-01687,62,91.96,One year,2,DSL,2020-11-17,No
+CUST-01688,69,102.65,One year,1,Fiber optic,2020-07-03,No
+CUST-01689,62,84.64,Month-to-month,2,DSL,2020-04-28,No
+CUST-01690,58,38.61,Month-to-month,1,DSL,2021-11-07,No
+CUST-01691,18,23.74,Two year,3,Fiber optic,2023-12-18,Yes
+CUST-01692,0,78.04,Two year,3,Fiber optic,2022-03-30,Yes
+CUST-01693,1,66.27,Month-to-month,3,DSL,2020-11-06,Yes
+CUST-01694,21,39.97,Two year,3,No,2022-02-23,No
+CUST-01695,13,56.81,Month-to-month,4,DSL,2024-01-08,Yes
+CUST-01696,67,74.15,Month-to-month,2,DSL,2021-11-24,Yes
+CUST-01697,17,83.29,Month-to-month,2,DSL,2022-09-20,Yes
+CUST-01698,5,67.66,One year,3,DSL,2021-07-28,Yes
+CUST-01699,26,117.14,Two year,1,Fiber optic,2021-09-04,Yes
+CUST-01700,63,24.62,Month-to-month,3,No,2023-09-26,Yes
+CUST-01701,27,85.82,One year,3,No,2021-03-01,No
+CUST-01702,41,110.96,One year,2,Fiber optic,2020-11-23,No
+CUST-01703,13,43.66,Month-to-month,3,DSL,2021-07-14,No
+CUST-01704,45,41.37,One year,1,Fiber optic,2022-03-25,No
+CUST-01705,48,96.22,Month-to-month,2,No,2021-08-14,No
+CUST-01706,56,68.64,Month-to-month,1,Fiber optic,2022-12-20,No
+CUST-01707,58,119.22,Month-to-month,0,Fiber optic,2023-05-17,Yes
+CUST-01708,17,78.91,Month-to-month,2,Fiber optic,2022-01-04,Yes
+CUST-01709,7,112.34,Month-to-month,6,Fiber optic,2023-07-13,Yes
+CUST-01710,26,21.22,Month-to-month,1,Fiber optic,2023-01-22,No
+CUST-01711,17,35.45,Two year,4,Fiber optic,2021-02-15,Yes
+CUST-01712,68,88.44,Month-to-month,4,No,2023-01-24,No
+CUST-01713,43,61.65,One year,0,No,2022-10-26,Yes
+CUST-01714,47,103.6,Month-to-month,1,No,2022-09-08,No
+CUST-01715,58,62.89,One year,4,Fiber optic,2023-03-10,Yes
+CUST-01716,27,91.3,One year,0,Fiber optic,2021-08-15,Yes
+CUST-01717,6,76.62,One year,2,DSL,2020-09-25,Yes
+CUST-01718,7,31.99,Month-to-month,4,DSL,2023-04-23,Yes
+CUST-01719,53,91.8,Month-to-month,2,,2022-01-21,Yes
+CUST-01720,26,90.64,Two year,1,DSL,2020-10-11,No
+CUST-01721,37,31.57,Two year,1,Fiber optic,2020-11-25,No
+CUST-01722,49,76.19,Two year,2,Fiber optic,2023-03-23,No
+CUST-01723,20,53.57,Month-to-month,2,DSL,2021-07-02,Yes
+CUST-01724,56,65.88,One year,3,DSL,2021-11-07,No
+CUST-01725,61,62.28,Month-to-month,2,Fiber optic,2022-03-25,No
+CUST-01726,55,30.48,One year,0,Fiber optic,2022-03-22,No
+CUST-01727,23,35.8,One year,0,DSL,2022-12-20,No
+CUST-01728,57,28.68,Month-to-month,1,Fiber optic,2022-10-10,Yes
+CUST-01729,9,39.24,One year,1,DSL,2020-01-25,No
+CUST-01730,0,105.24,One year,0,DSL,2021-10-21,Yes
+CUST-01731,19,22.45,One year,2,DSL,2021-04-07,Yes
+CUST-01732,71,63.16,Month-to-month,4,DSL,2022-07-12,Yes
+CUST-01733,50,100.09,Two year,1,Fiber optic,2020-09-27,No
+CUST-01734,38,30.03,One year,2,Fiber optic,2020-06-18,No
+CUST-01735,67,42.77,Two year,3,DSL,2020-08-23,No
+CUST-01736,30,92.74,One year,1,DSL,2023-11-25,Yes
+CUST-01737,37,84.76,One year,1,No,2023-10-05,No
+CUST-01738,56,76.3,Two year,1,Fiber optic,2020-01-29,No
+CUST-01739,5,37.16,One year,4,DSL,2022-01-21,No
+CUST-01740,59,99.45,Month-to-month,1,Fiber optic,2020-11-28,No
+CUST-01741,61,34.14,Month-to-month,0,Fiber optic,2021-07-30,No
+CUST-01742,31,33.48,One year,3,No,2021-07-05,No
+CUST-01743,70,99.5,One year,3,DSL,2023-01-13,No
+CUST-01744,17,56.92,Two year,1,DSL,2021-01-27,No
+CUST-01745,31,51.26,Month-to-month,2,No,2022-10-28,No
+CUST-01746,31,47.87,Two year,2,DSL,2023-11-11,Yes
+CUST-01747,39,52.5,One year,0,DSL,2023-06-05,No
+CUST-01748,50,54.06,One year,2,Fiber optic,2021-08-07,No
+CUST-01749,38,89.64,Two year,0,No,2020-05-24,Yes
+CUST-01750,68,44.03,Two year,1,DSL,2020-04-13,Yes
+CUST-01751,39,52.53,Month-to-month,2,No,2022-10-28,Yes
+CUST-01752,13,97.62,Month-to-month,2,No,2023-04-25,Yes
+CUST-01753,35,111.32,Two year,2,No,2021-12-27,No
+CUST-01754,11,81.28,Two year,4,Fiber optic,2020-11-01,No
+CUST-01755,54,30.51,Month-to-month,1,DSL,2021-09-20,No
+CUST-01756,36,74.16,Month-to-month,3,DSL,2021-11-08,Yes
+CUST-01757,51,82.78,One year,2,DSL,2022-12-17,No
+CUST-01758,34,51.41,Month-to-month,1,Fiber optic,2020-02-27,No
+CUST-01759,58,102.8,Month-to-month,3,No,2022-10-14,No
+CUST-01760,28,98.21,Month-to-month,5,Fiber optic,2022-04-25,No
+CUST-01761,9,77.53,Month-to-month,3,No,2022-06-09,Yes
+CUST-01762,8,34.5,One year,3,Fiber optic,2021-07-08,Yes
+CUST-01763,17,89.74,Month-to-month,3,DSL,2021-10-07,Yes
+CUST-01764,25,109.53,Two year,1,DSL,2020-02-07,No
+CUST-01765,59,45.01,Month-to-month,1,DSL,2022-11-03,No
+CUST-01766,59,115.87,One year,2,Fiber optic,2023-02-24,Yes
+CUST-01767,58,97.13,Month-to-month,0,No,2022-11-25,Yes
+CUST-01768,18,50.03,Month-to-month,0,DSL,2021-02-11,Yes
+CUST-01769,12,81.68,Two year,2,No,2021-07-24,No
+CUST-01770,1,50.78,One year,1,Fiber optic,2022-02-21,Yes
+CUST-01771,27,29.95,Month-to-month,1,Fiber optic,2020-10-24,Yes
+CUST-01772,10,102.41,Month-to-month,4,DSL,2022-02-06,Yes
+CUST-01773,67,86.58,Month-to-month,2,Fiber optic,2022-08-23,No
+CUST-01774,61,81.4,Two year,0,Fiber optic,2021-02-09,No
+CUST-01775,16,34.22,One year,0,Fiber optic,2023-02-07,No
+CUST-01776,27,57.74,One year,3,No,2022-07-11,Yes
+CUST-01777,6,107.66,Month-to-month,3,Fiber optic,2021-04-19,No
+CUST-01778,0,36.33,Two year,0,DSL,2021-09-13,Yes
+CUST-01779,7,24.79,Month-to-month,2,DSL,2020-01-11,Yes
+CUST-01780,25,39.12,Month-to-month,2,Fiber optic,2023-12-23,Yes
+CUST-01781,67,45.02,Two year,4,DSL,2022-05-21,Yes
+CUST-01782,59,98.36,Month-to-month,1,Fiber optic,2023-12-04,Yes
+CUST-01783,36,84.81,Month-to-month,2,Fiber optic,2020-01-08,Yes
+CUST-01784,44,21.73,Two year,2,Fiber optic,2020-03-04,No
+CUST-01785,38,21.73,Month-to-month,2,No,2022-08-12,Yes
+CUST-01786,42,76.69,One year,5,Fiber optic,2022-05-03,No
+CUST-01787,36,83.33,One year,2,No,2022-07-27,No
+CUST-01788,68,32.54,Month-to-month,0,DSL,2024-01-21,No
+CUST-01789,13,81.05,One year,1,Fiber optic,2023-10-20,No
+CUST-01790,13,44.04,Month-to-month,1,DSL,2021-05-20,Yes
+CUST-01791,41,53.67,One year,1,No,2022-01-21,No
+CUST-01792,6,60.88,Month-to-month,4,DSL,2023-06-09,Yes
+CUST-01793,12,31.62,Month-to-month,1,Fiber optic,2021-01-31,Yes
+CUST-01794,3,116.31,Two year,2,DSL,2021-08-14,Yes
+CUST-01795,16,117.38,Month-to-month,4,Fiber optic,2022-12-19,Yes
+CUST-01796,5,64.5,Month-to-month,4,,2021-02-24,Yes
+CUST-01797,40,45.75,Month-to-month,2,DSL,2022-12-21,Yes
+CUST-01798,55,115.86,Month-to-month,1,Fiber optic,2020-03-14,No
+CUST-01799,29,101.81,One year,6,Fiber optic,2023-08-17,Yes
+CUST-01800,53,92.42,Two year,5,Fiber optic,2023-12-31,Yes
+CUST-01801,22,66.18,Two year,0,No,2024-02-02,No
+CUST-01802,23,61.06,Month-to-month,1,,2021-07-05,No
+CUST-01803,36,97.93,One year,3,No,2022-03-01,No
+CUST-01804,59,71.96,One year,2,DSL,2020-07-23,No
+CUST-01805,34,86.06,One year,1,Fiber optic,2021-02-24,No
+CUST-01806,70,76.62,One year,1,Fiber optic,2021-12-31,No
+CUST-01807,6,91.22,Two year,2,DSL,2022-10-08,No
+CUST-01808,17,29.41,One year,2,DSL,2022-09-11,Yes
+CUST-01809,48,57.76,Month-to-month,2,DSL,2020-05-16,No
+CUST-01810,37,36.71,Two year,5,Fiber optic,2021-02-11,Yes
+CUST-01811,0,44.2,Two year,2,,2023-12-25,No
+CUST-01812,4,,Month-to-month,1,DSL,2022-10-01,Yes
+CUST-01813,60,70.33,Month-to-month,3,DSL,2022-11-20,Yes
+CUST-01814,10,21.9,Two year,2,Fiber optic,2021-01-29,No
+CUST-01815,29,116.4,Two year,2,DSL,2020-11-21,Yes
+CUST-01816,13,71.9,Month-to-month,5,Fiber optic,2020-06-20,Yes
+CUST-01817,19,25.26,One year,2,Fiber optic,2022-04-16,No
+CUST-01818,41,88.21,Month-to-month,1,DSL,2023-09-07,Yes
+CUST-01819,44,,Month-to-month,3,DSL,2022-01-29,Yes
+CUST-01820,51,30.68,One year,1,Fiber optic,2023-12-19,No
+CUST-01821,16,103.03,Two year,1,DSL,2021-03-06,No
+CUST-01822,37,39.79,Month-to-month,3,No,2023-01-05,No
+CUST-01823,14,30.48,Month-to-month,2,DSL,2021-12-08,Yes
+CUST-01824,36,25.69,One year,2,Fiber optic,2021-09-22,No
+CUST-01825,4,92.86,Two year,1,Fiber optic,2022-09-07,Yes
+CUST-01826,47,85.53,Month-to-month,4,Fiber optic,2020-12-26,No
+CUST-01827,0,,One year,1,Fiber optic,2021-11-26,Yes
+CUST-01828,49,42.15,Month-to-month,2,DSL,2021-06-10,No
+CUST-01829,37,90.47,Month-to-month,5,Fiber optic,2024-01-23,Yes
+CUST-01830,44,35.21,One year,1,DSL,2022-11-03,No
+CUST-01831,69,77.68,One year,2,DSL,2020-08-14,No
+CUST-01832,16,41.32,Month-to-month,1,No,2020-11-24,Yes
+CUST-01833,16,64.92,One year,2,DSL,2023-01-25,Yes
+CUST-01834,10,106.74,Month-to-month,1,Fiber optic,2022-05-31,Yes
+CUST-01835,5,50.26,Month-to-month,4,Fiber optic,2021-12-22,Yes
+CUST-01836,23,88.6,Month-to-month,2,Fiber optic,2023-10-27,Yes
+CUST-01837,47,63.83,Month-to-month,3,Fiber optic,2022-10-15,Yes
+CUST-01838,67,,Month-to-month,3,Fiber optic,2022-05-10,Yes
+CUST-01839,38,56.06,Two year,2,Fiber optic,2023-05-19,Yes
+CUST-01840,18,104.13,Two year,4,DSL,2020-01-21,No
+CUST-01841,31,117.3,Month-to-month,3,Fiber optic,2022-09-27,Yes
+CUST-01842,42,,Month-to-month,6,Fiber optic,2022-10-26,Yes
+CUST-01843,47,36.22,Month-to-month,2,Fiber optic,2022-11-23,No
+CUST-01844,21,54.55,Two year,1,DSL,2022-09-21,Yes
+CUST-01845,55,,Two year,1,Fiber optic,2023-12-25,No
+CUST-01846,31,75.39,Month-to-month,3,Fiber optic,2022-03-10,Yes
+CUST-01847,66,97.62,Month-to-month,1,No,2023-07-17,Yes
+CUST-01848,19,97.78,Month-to-month,1,Fiber optic,2020-11-20,Yes
+CUST-01849,31,27.11,Month-to-month,1,Fiber optic,2021-05-24,Yes
+CUST-01850,19,54.24,Month-to-month,1,DSL,2022-09-12,Yes
+CUST-01851,39,67.9,Month-to-month,3,Fiber optic,2022-11-20,Yes
+CUST-01852,39,114.52,Two year,6,Fiber optic,2021-08-14,No
+CUST-01853,61,109.82,Two year,4,DSL,2021-09-30,No
+CUST-01854,44,62.3,One year,2,DSL,2022-07-11,No
+CUST-01855,54,29.57,Month-to-month,2,DSL,2023-06-22,Yes
+CUST-01856,62,60.45,Two year,4,No,2023-05-15,No
+CUST-01857,16,73.59,Two year,4,Fiber optic,2022-10-02,No
+CUST-01858,6,110.44,Two year,4,DSL,2020-03-09,Yes
+CUST-01859,68,49.49,Month-to-month,0,No,2021-02-11,No
+CUST-01860,45,50.89,Two year,1,DSL,2021-09-14,No
+CUST-01861,30,82.72,Month-to-month,6,Fiber optic,2021-06-28,Yes
+CUST-01862,53,70.52,Month-to-month,3,Fiber optic,2021-05-15,Yes
+CUST-01863,33,39.59,One year,2,DSL,2022-09-13,Yes
+CUST-01864,18,34.47,Two year,5,DSL,2021-12-17,Yes
+CUST-01865,6,68.95,Two year,1,No,2022-12-08,No
+CUST-01866,2,97.94,Month-to-month,2,DSL,2021-04-28,Yes
+CUST-01867,26,97.88,Month-to-month,1,DSL,2023-10-15,Yes
+CUST-01868,25,117.58,Month-to-month,0,Fiber optic,2021-10-14,Yes
+CUST-01869,13,,Month-to-month,3,Fiber optic,2020-08-13,Yes
+CUST-01870,63,59.2,One year,3,DSL,2023-09-23,No
+CUST-01871,62,20.18,Month-to-month,1,DSL,2023-12-25,No
+CUST-01872,57,102.99,Month-to-month,1,Fiber optic,2022-12-11,Yes
+CUST-01873,37,84.66,Month-to-month,1,Fiber optic,2023-05-06,Yes
+CUST-01874,45,96.99,Two year,4,DSL,2022-03-08,Yes
+CUST-01875,21,67.06,Month-to-month,0,Fiber optic,2022-05-01,No
+CUST-01876,69,112.02,Month-to-month,2,DSL,2020-12-02,Yes
+CUST-01877,49,22.91,Month-to-month,3,No,2020-01-12,No
+CUST-01878,25,31.53,Month-to-month,1,Fiber optic,2022-01-10,Yes
+CUST-01879,12,57.6,Month-to-month,0,Fiber optic,2023-03-19,No
+CUST-01880,52,28.51,Month-to-month,2,Fiber optic,2021-09-10,Yes
+CUST-01881,70,28.79,Month-to-month,4,No,2023-10-05,No
+CUST-01882,47,76.69,One year,4,Fiber optic,2021-04-01,Yes
+CUST-01883,10,41.61,Month-to-month,4,Fiber optic,2020-11-25,No
+CUST-01884,16,82.65,Month-to-month,0,Fiber optic,2023-12-25,Yes
+CUST-01885,38,112.94,Two year,1,DSL,2023-02-11,Yes
+CUST-01886,48,102.39,One year,1,Fiber optic,2023-03-06,Yes
+CUST-01887,60,44.84,Two year,4,Fiber optic,2023-08-10,Yes
+CUST-01888,6,28.97,Month-to-month,1,Fiber optic,2021-05-07,Yes
+CUST-01889,70,115.02,One year,3,Fiber optic,2020-01-01,No
+CUST-01890,1,119.45,Month-to-month,1,Fiber optic,2020-08-27,Yes
+CUST-01891,63,57.45,Month-to-month,2,DSL,2023-02-19,No
+CUST-01892,65,66.07,Two year,2,Fiber optic,2020-08-29,No
+CUST-01893,21,34.53,One year,2,,2023-12-22,Yes
+CUST-01894,46,91.02,One year,2,No,2022-05-07,No
+CUST-01895,0,62.18,Month-to-month,4,No,2021-10-25,Yes
+CUST-01896,36,100.3,Month-to-month,1,Fiber optic,2022-01-22,Yes
+CUST-01897,26,77.73,Month-to-month,2,DSL,2020-06-08,No
+CUST-01898,20,24.28,Month-to-month,3,Fiber optic,2023-07-02,No
+CUST-01899,34,53.5,Month-to-month,1,Fiber optic,2022-04-18,Yes
+CUST-01900,61,100.86,Month-to-month,4,No,2020-05-05,Yes
+CUST-01901,30,88.81,Month-to-month,2,No,2023-04-19,Yes
+CUST-01902,27,83.25,One year,2,Fiber optic,2021-12-16,No
+CUST-01903,52,87.25,Month-to-month,2,Fiber optic,2023-05-18,Yes
+CUST-01904,23,80.5,Month-to-month,2,No,2021-08-06,Yes
+CUST-01905,62,84.11,Two year,1,No,2024-01-02,No
+CUST-01906,48,82.04,Month-to-month,3,Fiber optic,2021-11-11,Yes
+CUST-01907,59,73.34,Month-to-month,1,Fiber optic,2023-09-29,No
+CUST-01908,43,95.77,One year,1,DSL,2022-03-01,No
+CUST-01909,42,56.95,Month-to-month,3,DSL,2021-10-26,Yes
+CUST-01910,13,67.52,One year,2,Fiber optic,2023-08-27,No
+CUST-01911,9,60.14,Month-to-month,1,DSL,2023-06-09,No
+CUST-01912,27,40.92,Month-to-month,2,Fiber optic,2023-11-12,Yes
+CUST-01913,34,52.19,Month-to-month,1,Fiber optic,2021-05-13,Yes
+CUST-01914,70,25.5,Month-to-month,1,No,2020-06-28,Yes
+CUST-01915,41,52.55,Month-to-month,3,,2023-04-25,No
+CUST-01916,37,59.06,Two year,1,DSL,2022-08-09,Yes
+CUST-01917,6,,Month-to-month,2,Fiber optic,2023-06-02,Yes
+CUST-01918,58,42.05,Two year,2,DSL,2023-10-08,No
+CUST-01919,3,44.95,Month-to-month,1,Fiber optic,2023-09-08,Yes
+CUST-01920,11,42.75,Two year,2,DSL,2022-10-01,No
+CUST-01921,29,55.02,One year,1,Fiber optic,2023-01-04,Yes
+CUST-01922,26,34.49,Month-to-month,0,DSL,2021-05-24,Yes
+CUST-01923,35,93.15,Month-to-month,1,Fiber optic,2021-12-15,No
+CUST-01924,52,54.27,Month-to-month,1,No,2023-04-14,Yes
+CUST-01925,17,32.24,Month-to-month,2,No,2020-02-25,Yes
+CUST-01926,10,79.36,Month-to-month,2,No,2022-10-13,Yes
+CUST-01927,60,37.96,One year,1,No,2023-03-10,No
+CUST-01928,25,25.81,One year,1,DSL,2021-04-16,No
+CUST-01929,26,36.33,Month-to-month,2,No,2020-11-01,Yes
+CUST-01930,51,62.0,Month-to-month,3,Fiber optic,2023-08-14,Yes
+CUST-01931,27,89.35,Two year,2,No,2021-07-15,No
+CUST-01932,4,84.15,Month-to-month,2,Fiber optic,2023-09-09,No
+CUST-01933,53,20.52,One year,1,DSL,2023-10-26,No
+CUST-01934,23,99.33,Month-to-month,3,Fiber optic,2023-01-28,Yes
+CUST-01935,22,53.57,Two year,2,Fiber optic,2020-02-25,No
+CUST-01936,43,87.97,Month-to-month,1,Fiber optic,2023-01-16,Yes
+CUST-01937,6,23.27,Two year,5,DSL,2023-05-03,No
+CUST-01938,13,59.38,Month-to-month,3,DSL,2020-11-15,Yes
+CUST-01939,17,21.96,Two year,5,DSL,2023-10-26,No
+CUST-01940,40,101.63,Month-to-month,2,DSL,2020-08-01,Yes
+CUST-01941,68,38.7,Month-to-month,1,DSL,2021-01-21,No
+CUST-01942,18,87.45,Two year,0,Fiber optic,2021-05-17,Yes
+CUST-01943,2,47.71,One year,3,No,2022-12-21,No
+CUST-01944,27,33.54,Month-to-month,0,DSL,2021-05-30,No
+CUST-01945,8,113.03,Month-to-month,1,No,2020-07-16,Yes
+CUST-01946,51,79.5,Month-to-month,2,Fiber optic,2022-04-26,Yes
+CUST-01947,47,109.06,Two year,3,DSL,2023-12-11,No
+CUST-01948,63,50.66,One year,4,No,2022-02-19,No
+CUST-01949,30,102.98,Two year,3,Fiber optic,2022-08-02,Yes
+CUST-01950,13,114.17,Two year,5,No,2020-03-01,Yes
+CUST-01951,46,59.52,Month-to-month,3,DSL,2021-06-04,Yes
+CUST-01952,14,110.41,One year,1,DSL,2022-08-25,Yes
+CUST-01953,46,53.51,Two year,3,DSL,2021-11-14,Yes
+CUST-01954,45,52.46,Month-to-month,1,DSL,2022-06-13,Yes
+CUST-01955,4,119.57,Month-to-month,1,DSL,2020-12-20,Yes
+CUST-01956,10,115.24,One year,2,Fiber optic,2020-07-24,No
+CUST-01957,63,42.86,Two year,0,Fiber optic,2022-01-17,No
+CUST-01958,18,103.72,Month-to-month,3,Fiber optic,2022-03-16,Yes
+CUST-01959,58,54.25,Month-to-month,1,DSL,2023-02-09,No
+CUST-01960,13,117.92,One year,2,DSL,2022-06-07,No
+CUST-01961,12,104.98,One year,4,Fiber optic,2021-05-03,Yes
+CUST-01962,29,110.49,Two year,0,No,2021-04-21,Yes
+CUST-01963,9,77.37,Month-to-month,6,Fiber optic,2020-04-20,No
+CUST-01964,46,49.42,Month-to-month,5,DSL,2021-05-12,Yes
+CUST-01965,60,39.75,One year,3,DSL,2020-02-03,Yes
+CUST-01966,29,,Two year,3,Fiber optic,2020-02-19,No
+CUST-01967,24,87.15,Two year,1,No,2022-05-15,No
+CUST-01968,59,94.18,Month-to-month,2,No,2022-10-23,Yes
+CUST-01969,15,37.04,One year,0,DSL,2022-07-15,Yes
+CUST-01970,54,73.59,Month-to-month,1,DSL,2020-05-12,Yes
+CUST-01971,32,63.61,One year,1,Fiber optic,2021-04-16,No
+CUST-01972,11,40.82,Month-to-month,3,Fiber optic,2022-06-29,Yes
+CUST-01973,15,75.3,One year,3,No,2020-06-13,No
+CUST-01974,25,47.59,Month-to-month,0,Fiber optic,2020-08-17,Yes
+CUST-01975,21,73.51,Two year,3,Fiber optic,2024-01-30,No
+CUST-01976,22,40.01,Month-to-month,2,No,2020-03-24,Yes
+CUST-01977,30,109.99,Month-to-month,0,DSL,2021-01-17,No
+CUST-01978,41,53.81,Two year,1,Fiber optic,2020-08-18,No
+CUST-01979,9,81.03,Month-to-month,2,DSL,2021-05-05,Yes
+CUST-01980,52,32.19,Two year,1,DSL,2021-02-12,No
+CUST-01981,43,83.0,Month-to-month,1,Fiber optic,2023-08-27,No
+CUST-01982,50,47.2,One year,2,DSL,2023-02-27,No
+CUST-01983,16,115.65,Two year,3,Fiber optic,2023-01-31,Yes
+CUST-01984,64,59.42,Month-to-month,2,DSL,2022-08-16,No
+CUST-01985,26,80.74,Two year,2,No,2020-06-09,Yes
+CUST-01986,7,41.58,Month-to-month,2,,2022-03-16,Yes
+CUST-01987,54,106.15,One year,3,Fiber optic,2023-09-15,Yes
+CUST-01988,58,100.43,One year,3,Fiber optic,2022-10-26,No
+CUST-01989,57,44.56,Month-to-month,5,No,2023-11-15,No
+CUST-01990,58,111.1,Two year,3,Fiber optic,2020-01-29,No
+CUST-01991,13,24.02,Two year,2,Fiber optic,2022-03-14,No
+CUST-01992,18,95.26,Month-to-month,5,DSL,2020-10-19,Yes
+CUST-01993,17,65.79,Month-to-month,3,Fiber optic,2024-01-09,No
+CUST-01994,42,103.55,Month-to-month,3,Fiber optic,2021-12-13,Yes
+CUST-01995,44,66.55,Month-to-month,2,DSL,2023-04-22,No
+CUST-01996,70,26.56,Month-to-month,1,Fiber optic,2023-08-23,No
+CUST-01997,46,42.65,Two year,3,No,2022-04-13,No
+CUST-01998,54,119.44,Two year,1,No,2023-09-12,No
+CUST-01999,50,53.42,Two year,1,Fiber optic,2020-12-01,No
